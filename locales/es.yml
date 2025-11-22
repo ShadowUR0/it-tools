@@ -1,0 +1,410 @@
+home:
+  categories:
+    newestTools: "Herramientas más recientes"
+    favoriteTools: "Tus herramientas favoritas"
+    allTools: "Todas las herramientas"
+    favoritesDndToolTip: "Arrastra y suelta para reordenar tus favoritas"
+  subtitle: "Herramientas útiles para desarrolladores"
+  toggleMenu: "Mostrar/ocultar menú"
+  home: "Inicio"
+  uiLib: "Biblioteca UI"
+  support: "Apoyar el desarrollo de IT-Tools"
+  buyMeACoffee: "Invítame a un café"
+  follow:
+    title: "¿Te gusta IT-Tools?"
+    p1: "Danos una estrella en"
+    githubRepository: "Repositorio de IT-Tools en GitHub"
+    p2: "o síguenos en"
+    twitterXAccount: "Cuenta de IT-Tools en X"
+    thankYou: "¡Gracias!"
+  nav:
+    github: "Repositorio de GitHub"
+    githubRepository: "Repositorio de IT-Tools en GitHub"
+    twitterX: "Cuenta de X"
+    twitterXAccount: "Cuenta de IT-Tools en X"
+    about: "Acerca de IT-Tools"
+    aboutLabel: "Acerca de"
+    darkMode: "Modo oscuro"
+    lightMode: "Modo claro"
+    mode: "Cambiar entre modo claro/oscuro"
+
+popup:
+  support: "Soporte"
+  donateTitle: "Apoyar vía Binance"
+  donateId: "Copiar ID de Binance"
+  copied: "¡Copiado!"
+thankYou: "Gracias por tu apoyo ❤️"
+
+about:
+  content: >
+    # Sobre IT-Tools
+
+    Este maravilloso sitio web, creado con ❤ por [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about), reúne herramientas útiles para desarrolladores y personas que trabajan en TI. Si te resulta útil, no dudes en compartirlo con quienes creas que también pueda ayudarles y no olvides añadirlo a tus marcadores en la barra de accesos directos.
+
+    IT Tools es de código abierto (bajo la licencia GPL-3.0) y gratuito, y siempre lo será, pero alojarlo y renovar el nombre de dominio me cuesta dinero. Si quieres apoyar mi trabajo y animarme a añadir más herramientas, plantéate apoyarme [invitándome a un café](https://www.buymeacoffee.com/cthmsst).
+
+    ## Tecnologías
+
+    IT Tools está hecho con Vue.js (Vue 3) y la biblioteca de componentes Naive UI, y está alojado y desplegado de forma continua en Vercel. En algunas herramientas se utilizan bibliotecas de código abierto de terceros; puedes encontrar la lista completa en el archivo [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json) del repositorio.
+
+    ## ¿Has encontrado un bug? ¿Falta alguna herramienta?
+
+    Si necesitas una herramienta que todavía no está disponible aquí y crees que podría ser útil, puedes enviar una solicitud de funcionalidad en la [sección de issues](https://github.com/CorentinTh/it-tools/issues/new/choose) del repositorio de GitHub.
+
+    Y si has encontrado un bug o algo no funciona como esperas, abre un informe de error en la [sección de issues](https://github.com/CorentinTh/it-tools/issues/new/choose) del repositorio de GitHub.
+
+404:
+  notFound: "404 No encontrado"
+  sorry: "Lo sentimos, parece que esta página no existe"
+  maybe: "Puede que la caché esté haciendo cosas raras; prueba a recargar forzando."
+  backHome: "Volver al inicio"
+
+favoriteButton:
+  remove: "Quitar de favoritos"
+  add: "Añadir a favoritos"
+
+toolCard:
+  new: "Nuevo"
+
+search:
+  label: "Buscar"
+
+tools:
+  categories:
+    favorite-tools: "Tus herramientas favoritas"
+    crypto: "Criptografía"
+    converter: "Convertidores"
+    web: "Web"
+    images and videos: "Imágenes y vídeos"
+    development: "Desarrollo"
+    network: "Red"
+    math: "Matemáticas"
+    measurement: "Medición"
+    text: "Texto"
+    data: "Datos"
+
+  password-strength-analyser:
+    title: "Analizador de fuerza de contraseñas"
+    description: "Descubre la fuerza de tu contraseña con este analizador que funciona solo en el lado del cliente y estima el tiempo necesario para descifrarla."
+
+  chronometer:
+    title: "Cronómetro"
+    description: "Controla la duración de cualquier tarea. Básicamente un cronómetro con funciones sencillas."
+
+  token-generator:
+    title: "Generador de tokens"
+    description: "Genera cadenas aleatorias con los caracteres que quieras: letras mayúsculas o minúsculas, números y/o símbolos."
+
+    uppercase: "Mayúsculas (ABC...)"
+    lowercase: "Minúsculas (abc...)"
+    numbers: "Números (123...)"
+    symbols: "Símbolos (!-;...)"
+    length: "Longitud"
+    tokenPlaceholder: "El token..."
+    copied: "Token copiado al portapapeles"
+    button:
+      copy: "Copiar"
+      refresh: "Actualizar"
+
+  percentage-calculator:
+    title: "Calculadora de porcentajes"
+    description: "Calcula fácilmente porcentajes entre un valor y otro, o de un porcentaje a un valor."
+
+  svg-placeholder-generator:
+    title: "Generador de marcadores SVG"
+    description: "Genera imágenes SVG para usarlas como marcadores de posición en tus aplicaciones."
+
+  json-to-csv:
+    title: "JSON a CSV"
+    description: "Convierte JSON a CSV con detección automática de cabeceras."
+
+  camera-recorder:
+    title: "Grabador de cámara"
+    description: "Haz una foto o graba un vídeo desde tu webcam o cámara."
+
+  keycode-info:
+    title: "Información de keycode"
+    description: "Encuentra el keycode de JavaScript, code, location y modificadores de cualquier tecla pulsada."
+
+  emoji-picker:
+    title: "Selector de emojis"
+    description: "Copia y pega emojis fácilmente y obtén su valor Unicode y de puntos de código."
+
+  color-converter:
+    title: "Convertidor de color"
+    description: "Convierte colores entre diferentes formatos (hex, rgb, hsl y nombre CSS)."
+  image-converter:
+    title: "Convertidor de formato de imagen"
+    description: "Convierte imágenes entre PNG, JPEG y WebP directamente en tu navegador."
+
+  bcrypt:
+    title: "Bcrypt"
+    description: "Hashea y compara cadenas de texto usando bcrypt, una función de hash de contraseñas basada en el cifrado Blowfish."
+
+  crontab-generator:
+    title: "Generador de crontab"
+    description: "Valida y genera crontab y obtén la descripción de la programación en lenguaje natural."
+
+  http-status-codes:
+    title: "Códigos de estado HTTP"
+    description: "Lista de todos los códigos de estado HTTP, su nombre y su significado."
+
+  sql-prettify:
+    title: "Formateador de SQL"
+    description: "Da formato y embellece tus consultas SQL en línea (compatible con varios dialectos de SQL)."
+
+  benchmark-builder:
+    title: "Creador de benchmarks"
+    description: "Compara fácilmente el tiempo de ejecución de tareas con este sencillo creador de benchmarks en línea."
+
+  git-memo:
+    title: "Chuleta de Git"
+    description: "Git es un software de gestión de versiones distribuido. Con esta chuleta tendrás acceso rápido a los comandos de Git más comunes."
+
+  slugify-string:
+    title: "Convertir a slug"
+    description: "Haz que una cadena sea segura para usar en URLs, nombres de archivo e IDs."
+
+  encryption:
+    title: "Cifrar / descifrar texto"
+    description: "Cifra texto en claro y descifra texto cifrado usando algoritmos como AES, TripleDES, Rabbit o RC4."
+
+  random-port-generator:
+    title: "Generador de puertos aleatorios"
+    description: "Genera números de puerto aleatorios fuera del rango de puertos \"conocidos\" (0-1023)."
+
+  yaml-prettify:
+    title: "Formateador de YAML"
+    description: "Da formato a tu cadena YAML para que sea más legible."
+
+  eta-calculator:
+    title: "Calculadora de ETA"
+    description: "Una calculadora de ETA (tiempo estimado de llegada) para determinar la hora aproximada de finalización de una tarea, por ejemplo la hora de finalización y la duración de una descarga."
+
+  roman-numeral-converter:
+    title: "Convertidor de números romanos"
+    description: "Convierte números romanos a números y viceversa."
+
+  hmac-generator:
+    title: "Generador HMAC"
+    description: "Calcula un código de autenticación de mensajes basado en hash (HMAC) usando una clave secreta y tu función de hash favorita."
+
+  bip39-generator:
+    title: "Generador de frase BIP39"
+    description: "Genera una frase BIP39 a partir de un mnemónico existente o aleatorio, u obtén el mnemónico a partir de la frase."
+
+  base64-file-converter:
+    title: "Convertidor de archivos Base64"
+    description: "Convierte una cadena, archivo o imagen a su representación en Base64."
+
+  list-converter:
+    title: "Convertidor de listas"
+    description: "Procesa datos basados en columnas y aplica varios cambios (transponer, añadir prefijo y sufijo, invertir, ordenar, pasar a minúsculas, truncar valores) a cada fila."
+
+  base64-string-converter:
+    title: "Codificador/decodificador Base64"
+    description: "Codifica y decodifica cadenas a su representación en Base64."
+
+  toml-to-yaml:
+    title: "TOML a YAML"
+    description: "Analiza y convierte TOML a YAML."
+
+  math-evaluator:
+    title: "Evaluador de expresiones matemáticas"
+    description: "Una calculadora para evaluar expresiones matemáticas. Puedes usar funciones como sqrt, cos, sin, abs, etc."
+
+  json-to-yaml-converter:
+    title: "Convertidor JSON a YAML"
+    description: "Convierte JSON a YAML de forma sencilla con este conversor en línea."
+
+  url-parser:
+    title: "Analizador de URL"
+    description: "Analiza una URL en sus partes constituyentes (protocolo, origen, parámetros, puerto, usuario-contraseña, ...)."
+
+  iban-validator-and-parser:
+    title: "Validador y analizador de IBAN"
+    description: "Valida y analiza números IBAN. Comprueba si un IBAN es válido y obtén el país, el BBAN, si es un QR-IBAN y el formato legible."
+
+  user-agent-parser:
+    title: "Analizador de User-Agent"
+    description: "Detecta y analiza navegador, motor, sistema operativo, CPU y tipo/modelo de dispositivo a partir de una cadena user-agent."
+
+  numeronym-generator:
+    title: "Generador de numerónimos"
+    description: "Un numerónimo es una palabra donde se usa un número para formar una abreviatura. Por ejemplo, \"i18n\" es el numerónimo de \"internationalization\" donde 18 es el número de letras entre la i inicial y la n final."
+
+  case-converter:
+    title: "Convertidor de mayúsculas/minúsculas"
+    description: "Transforma el estilo de una cadena y elige entre diferentes formatos."
+
+  html-entities:
+    title: "Escapar entidades HTML"
+    description: "Escapa o desescapa entidades HTML (reemplaza caracteres como <, >, &, \" y ' por su versión HTML)."
+
+  json-prettify:
+    title: "Formateador de JSON"
+    description: "Da formato a tu cadena JSON para que sea legible."
+
+  docker-run-to-docker-compose-converter:
+    title: "Convertidor de docker run a docker-compose"
+    description: "Transforma comandos \"docker run\" en archivos docker-compose."
+
+  mac-address-lookup:
+    title: "Búsqueda de direcciones MAC"
+    description: "Encuentra el proveedor y fabricante de un dispositivo a partir de su dirección MAC."
+
+  mime-types:
+    title: "Tipos MIME"
+    description: "Convierte tipos MIME a extensiones de archivo y viceversa."
+
+  toml-to-json:
+    title: "TOML a JSON"
+    description: "Analiza y convierte TOML a JSON."
+
+  lorem-ipsum-generator:
+    title: "Generador de Lorem ipsum"
+    description: "Lorem ipsum es un texto de relleno usado habitualmente para mostrar el aspecto visual de un documento o tipografía sin depender de contenido con significado."
+
+  qrcode-generator:
+    title: "Generador de códigos QR"
+    description: "Genera y descarga un código QR para una URL (o texto plano), y personaliza los colores de fondo y de primer plano."
+
+  wifi-qrcode-generator:
+    title: "Generador de códigos QR de WiFi"
+    description: "Genera y descarga códigos QR para conectarse rápidamente a redes WiFi."
+
+  xml-formatter:
+    title: "Formateador de XML"
+    description: "Da formato a tu cadena XML para que sea más legible."
+
+  temperature-converter:
+    title: "Convertidor de temperatura"
+    description: "Convierte temperaturas entre Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur y Rømer."
+
+  chmod-calculator:
+    title: "Calculadora de chmod"
+    description: "Calcula permisos y comandos chmod con esta calculadora en línea."
+
+  rsa-key-pair-generator:
+    title: "Generador de pares de claves RSA"
+    description: "Genera un nuevo par de claves privadas y públicas RSA en formato PEM."
+
+  html-wysiwyg-editor:
+    title: "Editor HTML WYSIWYG"
+    description: "Editor HTML en línea y con muchas funciones que genera inmediatamente el código fuente del contenido."
+
+  yaml-to-toml:
+    title: "YAML a TOML"
+    description: "Analiza y convierte YAML a TOML."
+
+  mac-address-generator:
+    title: "Generador de direcciones MAC"
+    description: "Introduce la cantidad y el prefijo. Se generarán direcciones MAC en el formato elegido (mayúsculas o minúsculas)."
+
+  json-diff:
+    title: "Diferencias JSON"
+    description: "Compara dos objetos JSON y obtén las diferencias entre ellos."
+
+  jwt-parser:
+    title: "Analizador de JWT"
+    description: "Analiza y decodifica tu JSON Web Token (JWT) y muestra su contenido."
+
+  date-converter:
+    title: "Convertidor de fecha y hora"
+    description: "Convierte fecha y hora a los distintos formatos disponibles."
+
+  phone-parser-and-formatter:
+    title: "Analizador y formateador de teléfonos"
+    description: "Analiza, valida y da formato a números de teléfono. Obtén información como el prefijo de país, tipo, etc."
+
+  ipv4-subnet-calculator:
+    title: "Calculadora de subredes IPv4"
+    description: "Analiza tus bloques IPv4 CIDR y obtén toda la información necesaria sobre tu subred."
+
+  og-meta-generator:
+    title: "Generador de metaetiquetas Open Graph"
+    description: "Genera etiquetas HTML Open Graph y para redes sociales para tu sitio web."
+
+  ipv6-ula-generator:
+    title: "Generador de IPv6 ULA"
+    description: "Genera direcciones IP locales no enrutable para tu red según la RFC4193."
+
+  hash-text:
+    title: "Hashear texto"
+    description: "Hashea una cadena de texto usando la función que necesites: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 o RIPEMD160."
+
+  json-to-toml:
+    title: "JSON a TOML"
+    description: "Analiza y convierte JSON a TOML."
+
+  device-information:
+    title: "Información del dispositivo"
+    description: "Obtén información sobre tu dispositivo actual (tamaño de pantalla, relación de píxeles, user agent, ...)."
+
+  pdf-signature-checker:
+    title: "Verificador de firmas PDF"
+    description: "Verifica las firmas de un archivo PDF y comprueba si se ha modificado desde que se firmó."
+
+  json-minify:
+    title: "Minificador de JSON"
+    description: "Minimiza y comprime tu JSON eliminando espacios en blanco innecesarios."
+
+  ulid-generator:
+    title: "Generador de ULID"
+    description: "Genera identificadores ULID (Universally Unique Lexicographically Sortable Identifier) aleatorios."
+
+  string-obfuscator:
+    title: "Ofuscador de cadenas"
+    description: "Ofusca una cadena (como un secreto, un IBAN o un token) para poder compartirla e identificarla sin revelar su contenido."
+
+  base-converter:
+    title: "Convertidor de bases numéricas"
+    description: "Convierte números entre distintas bases (decimal, hexadecimal, binario, octal, base64, ...)."
+
+  yaml-to-json-converter:
+    title: "Convertidor YAML a JSON"
+    description: "Convierte YAML a JSON de forma sencilla con este conversor en línea."
+
+  uuid-generator:
+    title: "Generador de UUID"
+    description: "Un UUID (Identificador Universalmente Único) es un número de 128 bits usado para identificar información en sistemas informáticos. El número de UUID posibles es 16^32, es decir 2^128 o alrededor de 3,4x10^38 (¡que son muchos!)."
+
+  ipv4-address-converter:
+    title: "Convertidor de direcciones IPv4"
+    description: "Convierte una dirección IP a decimal, binario, hexadecimal o incluso a una representación IPv6."
+
+  text-statistics:
+    title: "Estadísticas de texto"
+    description: "Obtén información sobre un texto: número de caracteres, número de palabras, tamaño en bytes, ..."
+
+  text-to-nato-alphabet:
+    title: "Texto a alfabeto NATO"
+    description: "Transforma texto al alfabeto fonético de la OTAN para su transmisión oral."
+
+  basic-auth-generator:
+    title: "Generador de autenticación básica"
+    description: "Genera una cabecera de autenticación básica en Base64 a partir de un nombre de usuario y contraseña."
+
+  text-to-unicode:
+    title: "Texto a Unicode"
+    description: "Analiza y convierte texto a Unicode y viceversa."
+
+  ipv4-range-expander:
+    title: "Calculadora de rango IPv4"
+    description: "A partir de una dirección IPv4 inicial y final, calcula una subred IPv4 válida junto con su notación CIDR."
+
+  text-diff:
+    title: "Comparador de textos"
+    description: "Compara dos textos y muestra las diferencias entre ellos."
+
+  otp-generator:
+    title: "Generador de códigos OTP"
+    description: "Genera y valida códigos OTP (contraseñas de un solo uso) basados en tiempo para autenticación multifactor."
+
+  url-encoder:
+    title: "Codificador/decodificador de URL"
+    description: "Codifica texto al formato de URL (\"percent-encoded\") o lo decodifica desde él."
+
+  text-to-binary:
+    title: "Texto a binario ASCII"
+    description: "Convierte texto a su representación binaria ASCII y viceversa."

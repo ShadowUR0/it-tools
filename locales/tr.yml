@@ -1,0 +1,320 @@
+home:
+  categories:
+    newestTools: En yeni araçlar
+    favoriteTools: Favori araçlarınız
+    allTools: Tüm araçlar
+    favoritesDndToolTip: Favorileri yeniden sıralamak için sürükleyip bırakın
+  subtitle: Geliştiriciler için kullanışlı araçlar
+  toggleMenu: Menüyü değiştir
+  home: Ev
+  uiLib: Kullanıcı Arayüzü Kitaplığı
+  support: BT Araçlarının geliştirilmesini destekleyin
+  buyMeACoffee: Bana bir kahve al
+  follow:
+    title: Aletleri beğendin mi?
+    p1: Bize bir yıldız ver
+    githubRepository: BT Araçları GitHub deposu
+    p2: veya bizi takip edin
+    twitterXAccount: IT-Tools X hesabı
+    thankYou: Teşekkür ederim!
+  nav:
+    github: GitHub deposu
+    githubRepository: BT Araçları GitHub deposu
+    twitterX: X hesabı
+    twitterXAccount: BT Araçları X hesabı
+    about: BT Araçları Hakkında
+    aboutLabel: Hakkında
+    darkMode: Karanlık mod
+    lightMode: Işık modu
+    mode: Karanlık/açık modu değiştir
+popup:
+  support: Destek
+  donateTitle: Binance aracılığıyla destek
+  donateId: Binance Kimliğini Kopyala
+  copied: Kopyalandı!
+  thankYou: Desteğiniz için teşekkür ederiz ❤️
+about:
+  content: '# BT Araçları Hakkında
+
+    ❤ ile [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about) tarafından hazırlanan bu harika web sitesi, geliştiriciler ve BT alanında çalışan kişiler için faydalı araçları bir araya getiriyor.Yararlı bulursanız, lütfen yararlı bulabileceğini düşündüğünüz kişilerle de paylaşmaktan çekinmeyin ve kısayol çubuğunuza yer işareti koymayı unutmayın!
+
+    BT Araçları açık kaynaklıdır (GPL-3.0 lisansı altında) ve ücretsizdir ve her zaman da öyle kalacaktır, ancak alan adını barındırmak ve yenilemek bana paraya mal oluyor.Çalışmamı desteklemek ve daha fazla araç eklemem için beni teşvik etmek istiyorsanız lütfen [bana sponsor olarak](https://www.buymeacoffee.com/cthmsst) destek olmayı düşünün.
+
+    ## Teknolojiler
+
+    BT Araçları, Naive UI bileşen kitaplığıyla Vue.js''de (Vue 3) üretilmiştir ve Vercel tarafından barındırılır ve sürekli olarak dağıtılır.Bazı araçlarda üçüncü taraf açık kaynak kitaplıkları kullanılır; tam listeyi deponun [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json) dosyasında bulabilirsiniz.
+
+    ## Bir hata mı buldunuz?Bir alet mi eksik?
+
+    Şu anda burada bulunmayan bir araca ihtiyacınız varsa ve yararlı olabileceğini düşünüyorsanız GitHub deposundaki [sorunlar bölümünde](https://github.com/CorentinTh/it-tools/issues/new/choose) bir özellik isteği gönderebilirsiniz.
+
+    Bir hata bulduysanız veya bir şey beklendiği gibi çalışmıyorsa lütfen GitHub deposundaki [sorunlar bölümünde](https://github.com/CorentinTh/it-tools/issues/new/choose) bir hata raporu gönderin.'
+404:
+  notFound: 404 Bulunamadı
+  sorry: Üzgünüz, bu sayfa mevcut değil
+  maybe: Belki önbellek zor şeyler yapıyordur, zorla yenilemeyi deneyin?
+  backHome: Eve dön
+favoriteButton:
+  remove: Favorilerden kaldır
+  add: Favorilere ekle
+toolCard:
+  new: Yeni
+search:
+  label: Aramak
+tools:
+  categories:
+    favorite-tools: Favori araçlarınız
+    crypto: Kripto
+    converter: Dönüştürücü
+    web: ağ
+    images and videos: Görseller ve Videolar
+    development: Gelişim
+    network: Ağ
+    math: Matematik
+    measurement: Ölçüm
+    text: Metin
+    data: Veri
+  password-strength-analyser:
+    title: Şifre gücü analizörü
+    description: Yalnızca istemci tarafında kullanılabilen bu şifre gücü analiz aracı ve kırılma süresi tahmin aracıyla şifrenizin gücünü keşfedin.
+  chronometer:
+    title: Kronometre
+    description: Bir şeyin süresini izleyin.Temelde basit kronometre özelliklerine sahip bir kronometre.
+  token-generator:
+    title: Jeton oluşturucu
+    description: İstediğiniz karakterleri, büyük veya küçük harfleri, sayıları ve/veya simgeleri içeren rastgele dize oluşturun.
+    uppercase: Büyük harf (ABC...)
+    lowercase: Küçük harf (abc...)
+    numbers: Sayılar (123...)
+    symbols: Semboller (!-;...)
+    length: Uzunluk
+    tokenPlaceholder: Jeton...
+    copied: Jeton panoya kopyalandı
+    button:
+      copy: Kopyala
+      refresh: Yenile
+  percentage-calculator:
+    title: Yüzde hesaplayıcı
+    description: Bir değerden başka bir değere veya yüzdeden bir değere yüzdeleri kolayca hesaplayın.
+  svg-placeholder-generator:
+    title: SVG yer tutucu oluşturucu
+    description: Uygulamalarınızda yer tutucu olarak kullanmak üzere svg görüntüleri oluşturun.
+  json-to-csv:
+    title: JSON'dan CSV'ye dönüştürücü
+    description: Otomatik başlık algılamayla JSON'u CSV'ye dönüştürün.
+  camera-recorder:
+    title: Kamera kaydedici
+    description: Web kameranızdan veya kameranızdan resim çekin veya video kaydedin.
+  keycode-info:
+    title: Anahtar kodu bilgisi
+    description: Basılan herhangi bir tuşun javascript anahtar kodunu, kodunu, konumunu ve değiştiricilerini bulun.
+  emoji-picker:
+    title: Emoji seçici
+    description: Emojileri kolayca kopyalayıp yapıştırın ve her emojinin unicode ve kod puanı değerini alın.
+  color-converter:
+    title: Renk dönüştürücü
+    description: Farklı formatlar arasında rengi dönüştürün (hex, rgb, hsl ve css adı)
+  bcrypt:
+    title: Bkript
+    description: Bcrypt kullanarak metin dizesini karmalayın ve karşılaştırın.Bcrypt, Blowfish şifresini temel alan bir şifre karma işlevidir.
+  crontab-generator:
+    title: Crontab oluşturucu
+    description: Crontab'ı doğrulayın ve oluşturun ve cron programının insanlar tarafından okunabilir açıklamasını alın.
+  http-status-codes:
+    title: HTTP durum kodları
+    description: Tüm HTTP durum kodlarının listesi, adları ve anlamları.
+  sql-prettify:
+    title: SQL güzelleştirme ve biçimlendirme
+    description: SQL sorgularınızı çevrimiçi olarak biçimlendirin ve güzelleştirin (çeşitli SQL lehçelerini destekler).
+  benchmark-builder:
+    title: Karşılaştırma oluşturucu
+    description: Bu çok basit çevrimiçi kıyaslama oluşturucuyla görevlerin yürütme sürelerini kolayca karşılaştırın.
+  git-memo:
+    title: Git yardımcı sayfası
+    description: Git, merkezi olmayan bir sürüm yönetimi yazılımıdır.Bu kısa notla en yaygın git komutlarına hızlı bir şekilde erişebileceksiniz.
+  slugify-string:
+    title: Dizeyi yavaşlat
+    description: Bir dize URL'sini, dosya adını ve kimliğini güvenli hale getirin.
+  encryption:
+    title: Metni şifrele / şifresini çöz
+    description: AES, TripleDES, Rabbit veya RC4 gibi kripto algoritmalarını kullanarak açık metni şifreleyin ve şifreli metnin şifresini çözün.
+  random-port-generator:
+    title: Rastgele bağlantı noktası oluşturucu
+    description: '"Bilinen" bağlantı noktaları aralığının (0-1023) dışında rastgele bağlantı noktası numaraları oluşturun.'
+  yaml-prettify:
+    title: YAML güzelleştirme ve biçimlendirme
+    description: YAML dizginizi kullanıcı dostu, insanlar tarafından okunabilir bir formatta güzelleştirin.
+  eta-calculator:
+    title: ETA hesaplayıcı
+    description: Bir görevin yaklaşık bitiş zamanını (örneğin, bir dosya indirme işleminin bitiş zamanı ve süresi) belirlemek için bir ETA (Tahmini Varış Süresi) hesaplayıcısı.
+  roman-numeral-converter:
+    title: Romen rakamı dönüştürücü
+    description: Romen rakamlarını sayılara, sayıları da Romen rakamlarına dönüştürün.
+  hmac-generator:
+    title: Hmac jeneratörü
+    description: Gizli bir anahtar ve favori karma işlevinizi kullanarak karma tabanlı bir mesaj kimlik doğrulama kodunu (HMAC) hesaplar.
+  bip39-generator:
+    title: BIP39 parola oluşturucu
+    description: Mevcut veya rastgele bir anımsatıcıdan bir BIP39 parolası oluşturun veya anımsatıcıyı paroladan alın.
+  base64-file-converter:
+    title: Base64 dosya dönüştürücü
+    description: Bir dizeyi, dosyayı veya görüntüyü base64 temsiline dönüştürün.
+  list-converter:
+    title: Liste dönüştürücü
+    description: Bu araç, sütun tabanlı verileri işleyebilir ve her satıra çeşitli değişiklikler uygulayabilir (transpoze etme, önek ve sonek ekleme, ters liste, sıralama listesi, küçük harf değerleri, değerleri kesme).
+  base64-string-converter:
+    title: Base64 dizi kodlayıcı/kod çözücü
+    description: Basitçe dizeleri base64 gösterimlerine kodlayın ve kodunu çözün.
+  toml-to-yaml:
+    title: TOML'den YAML'ye dönüştürücü
+    description: TOML'u ayrıştırın ve YAML'ye dönüştürün.
+  math-evaluator:
+    title: Matematik değerlendiricisi
+    description: Matematiksel ifadeleri değerlendirmek için bir hesap makinesi.Sqrt, cos, sin, abs vb. işlevleri kullanabilirsiniz.
+  json-to-yaml-converter:
+    title: JSON'den YAML'ye dönüştürücü
+    description: Bu çevrimiçi canlı dönüştürücüyle JSON'u YAML'ye dönüştürmeniz yeterli.
+  url-parser:
+    title: URL ayrıştırıcı
+    description: Bir URL'yi ayrı bileşen parçalarına ayrıştırın (protokol, kaynak, parametreler, bağlantı noktası, kullanıcı adı-şifre, ...)
+  iban-validator-and-parser:
+    title: IBAN doğrulayıcı ve ayrıştırıcı
+    description: IBAN numaralarını doğrulayın ve ayrıştırın.Bir IBAN'ın geçerli olup olmadığını kontrol edin ve QR-IBAN ise BBAN'ı ve IBAN dostu biçimini alın.
+  user-agent-parser:
+    title: Kullanıcı aracısı ayrıştırıcısı
+    description: Bir kullanıcı aracısı dizesinden Tarayıcı, Motor, İşletim Sistemi, CPU ve Cihaz türünü/modelini algılayın ve ayrıştırın.
+  numeronym-generator:
+    title: Numeronim oluşturucu
+    description: Numeronim, bir sayının kısaltma oluşturmak için kullanıldığı bir kelimedir.Örneğin, "i18n", "uluslararasılaşma"nın bir sayısal adıdır; burada 18, sözcükteki ilk i ile son n arasındaki harflerin sayısını belirtir.
+  case-converter:
+    title: Vaka dönüştürücü
+    description: Bir dizenin büyük/küçük harf durumunu dönüştürün ve farklı formatlar arasında seçim yapın
+  html-entities:
+    title: HTML varlıklarından kaçış
+    description: HTML varlıklarından kaçış veya kaçışı kaldırma (<,>, &, " ve \' gibi karakterleri HTML sürümleriyle değiştirin)
+  json-prettify:
+    title: JSON'u güzelleştirme ve biçimlendirme
+    description: JSON dizenizi kullanıcı dostu, insanlar tarafından okunabilir bir formatta güzelleştirin.
+  docker-run-to-docker-compose-converter:
+    title: Docker, Docker oluşturma dönüştürücüsüne çalıştırılır
+    description: '"Docker run" komutlarını docker tarafından oluşturulan dosyalara dönüştürür!'
+  mac-address-lookup:
+    title: MAC adresi arama
+    description: Bir cihazın satıcısını ve üreticisini MAC adresine göre bulun.
+  mime-types:
+    title: MIME türleri
+    description: MIME türlerini dosya uzantılarına (veya tam tersi) dönüştürün.
+  toml-to-json:
+    title: TOML'den JSON'ye dönüştürücü
+    description: TOML'yi ayrıştırın ve JSON'a dönüştürün.
+  lorem-ipsum-generator:
+    title: Lorem ipsum oluşturucu
+    description: Lorem ipsum, anlamlı içeriğe dayanmadan bir belgenin veya yazı tipinin görsel biçimini göstermek için yaygın olarak kullanılan bir yer tutucu metindir
+  qrcode-generator:
+    title: QR Kod oluşturucu
+    description: Bir URL (veya yalnızca düz metin) için bir QR kodu oluşturup indirin ve arka plan ile ön plan renklerini özelleştirin.
+  wifi-qrcode-generator:
+    title: WiFi QR Kodu oluşturucu
+    description: WiFi ağlarına hızlı bağlantı için QR kodları oluşturun ve indirin.
+  xml-formatter:
+    title: XML biçimlendirici
+    description: XML dizginizi kullanıcı dostu, insanların okuyabileceği bir formatta güzelleştirin.
+  temperature-converter:
+    title: Sıcaklık dönüştürücü
+    description: Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur ve Rømer için derece sıcaklık dönüşümleri.
+  chmod-calculator:
+    title: Chmod hesaplayıcı
+    description: Bu çevrimiçi chmod hesaplayıcıyla chmod izinlerinizi ve komutlarınızı hesaplayın.
+  rsa-key-pair-generator:
+    title: RSA anahtar çifti oluşturucu
+    description: Yeni bir rastgele RSA özel ve genel pem sertifikası anahtar çifti oluşturun.
+  html-wysiwyg-editor:
+    title: HTML WYSIWYG düzenleyicisi
+    description: İçeriğin kaynak kodunu anında oluşturan çevrimiçi, zengin özelliklere sahip WYSIWYG HTML düzenleyicisi.
+  yaml-to-toml:
+    title: YAML'den TOML'ye dönüştürücü
+    description: YAML'yi ayrıştırın ve TOML'ye dönüştürün.
+  mac-address-generator:
+    title: MAC adresi oluşturucu
+    description: Miktarı ve öneki girin.MAC adresleri seçtiğiniz harflerle (büyük veya küçük harf) oluşturulacaktır.
+  json-diff:
+    title: JSON farkı
+    description: İki JSON nesnesini karşılaştırın ve aralarındaki farkları öğrenin.
+  jwt-parser:
+    title: JWT ayrıştırıcı
+    description: JSON Web Simgenizi (jwt) ayrıştırıp kodunu çözün ve içeriğini görüntüleyin.
+  date-converter:
+    title: Tarih-saat dönüştürücü
+    description: Tarih ve saati çeşitli farklı formatlara dönüştürün
+  phone-parser-and-formatter:
+    title: Telefon ayrıştırıcı ve biçimlendirici
+    description: Telefon numaralarını ayrıştırın, doğrulayın ve biçimlendirin.Telefon numarası hakkında ülke kodu, tür vb. gibi bilgileri alın.
+  ipv4-subnet-calculator:
+    title: IPv4 alt ağ hesaplayıcısı
+    description: IPv4 CIDR bloklarınızı ayrıştırın ve alt ağınız hakkında ihtiyacınız olan tüm bilgileri alın.
+  og-meta-generator:
+    title: Açık grafik meta oluşturucusu
+    description: Web siteniz için açık grafik ve sosyal HTML meta etiketleri oluşturun.
+  ipv6-ula-generator:
+    title: IPv6 ULA oluşturucu
+    description: Ağınız için RFC4193'e göre kendi yerel, yönlendirilemeyen IP adreslerinizi oluşturun.
+  hash-text:
+    title: Karma metin
+    description: 'İhtiyacınız olan işlevi kullanarak bir metin dizesini karmalayın: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 veya RIPEMD160'
+  json-to-toml:
+    title: JSON'den TOML'ye dönüştürücü
+    description: JSON'u ayrıştırın ve TOML'ye dönüştürün.
+  device-information:
+    title: Cihaz bilgileri
+    description: Mevcut cihazınız hakkında bilgi alın (ekran boyutu, piksel oranı, kullanıcı aracısı, ...)
+  pdf-signature-checker:
+    title: PDF imza denetleyicisi
+    description: Bir PDF dosyasının imzalarını doğrulayın.İmzalı bir PDF dosyası, dosyanın içeriğinin imzalandıktan sonra değiştirilip değiştirilmediğini belirlemek için kullanılabilecek bir veya daha fazla imza içerir.
+  json-minify:
+    title: JSON küçültme
+    description: Gereksiz boşlukları kaldırarak JSON'unuzu küçültün ve sıkıştırın.
+  ulid-generator:
+    title: ULID oluşturucu
+    description: Rastgele Evrensel Olarak Benzersiz Sözlüksel Olarak Sıralanabilir Tanımlayıcı (ULID) oluşturun.
+  string-obfuscator:
+    title: Dize kafa karıştırıcı
+    description: İçeriğini açığa vurmadan paylaşılabilir ve tanımlanabilir hale getirmek için bir dizeyi (gizli bilgi, IBAN veya jeton gibi) gizleyin.
+  base-converter:
+    title: Tamsayı tabanı dönüştürücü
+    description: Bir sayıyı farklı tabanlar arasında dönüştürme (ondalık, onaltılık, ikili, sekizli, base64, ...)
+  yaml-to-json-converter:
+    title: YAML'den JSON'ye dönüştürücü
+    description: Bu çevrimiçi canlı dönüştürücüyle YAML'yi JSON'a dönüştürmeniz yeterli.
+  uuid-generator:
+    title: UUID oluşturucu
+    description: Evrensel Benzersiz Tanımlayıcı (UUID), bilgisayar sistemlerindeki bilgileri tanımlamak için kullanılan 128 bitlik bir sayıdır.Olası UUID'lerin sayısı 16^32'dir, bu da 2^128 veya yaklaşık 3,4x10^38'dir (ki bu çok fazla!).
+  ipv4-address-converter:
+    title: IPv4 adres dönüştürücü
+    description: Bir IP adresini ondalık, ikili, onaltılık ve hatta IPv6 gösterimine dönüştürün.
+  text-statistics:
+    title: Metin istatistikleri
+    description: Bir metin hakkında bilgi, karakter sayısı, kelime sayısı, bayt cinsinden boyutu, ...
+  text-to-nato-alphabet:
+    title: NATO alfabesine metin
+    description: Sözlü aktarım için metni NATO fonetik alfabesine dönüştürün.
+  basic-auth-generator:
+    title: Temel kimlik doğrulama oluşturucu
+    description: Kullanıcı adı ve paroladan base64 temel kimlik doğrulama başlığı oluşturun.
+  text-to-unicode:
+    title: Unicode'a metin
+    description: Metni unicode'a (veya tersi) ayrıştırın ve dönüştürün
+  ipv4-range-expander:
+    title: IPv4 aralık genişletici
+    description: Bir başlangıç ​​ve bitiş IPv4 adresi verildiğinde bu araç, CIDR gösterimiyle birlikte geçerli bir IPv4 alt ağını hesaplar.
+  text-diff:
+    title: Metin farkı
+    description: İki metni karşılaştırın ve aralarındaki farkları görün.
+  otp-generator:
+    title: OTP kod oluşturucu
+    description: Çok faktörlü kimlik doğrulama için zamana dayalı OTP (tek kullanımlık şifre) oluşturun ve doğrulayın.
+  url-encoder:
+    title: URL biçimli dizeleri kodlama/kod çözme
+    description: Metni URL kodlu formatta ("yüzde kodlu" olarak da bilinir) kodlayın veya kodunu çözün.
+  text-to-binary:
+    title: ASCII ikili dosyasına metin
+    description: Metni ASCII ikili gösterimine (veya tam tersi) dönüştürün.

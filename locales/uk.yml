@@ -1,0 +1,402 @@
+home:
+  categories:
+    newestTools: Найновіші інструменти
+    favoriteTools: 'Ваші улюблені інструменти'
+    allTools: 'Усі інструменти'
+    favoritesDndToolTip: 'Перетягніть і відпустіть, щоб змінити порядок улюблених'
+  subtitle: 'Зручні інструменти для розробників'
+  toggleMenu: 'Перемикання меню'
+  home: Головна
+  uiLib: 'UI Бібліотека'
+  support: 'Підтримка розробки IT Tools'
+  buyMeACoffee: 'Купи мені каву'
+  follow:
+    title: 'Вам подобаються інструменти IT?'
+    p1: 'Додайте нам зірку на'
+    githubRepository: 'GitHub-репозиторій IT-Tools'
+    p2: 'або слідкуйте за нами на'
+    twitterXAccount: 'X-акаунт IT-Tools'
+    thankYou: 'Дякуємо!'
+  nav:
+    github: 'GitHub-репозиторій'
+    githubRepository: 'GitHub-репозиторій IT-Tools'
+    twitterX: 'X'
+    twitterXAccount: 'X-акаунт IT-Tools'
+    about: 'Про IT-Tools'
+    aboutLabel: 'Про нас'
+    darkMode: 'Темний режим'
+    lightMode: 'Світлий режим'
+    mode: 'Перемикання темного/світлого режиму'
+popup:
+  support: "Підтримати"
+  donateTitle: "Підтримати через Binance"
+  donateId: "Скопіювати Binance ID"
+  copied: "Скопійовано!"
+thankYou: "Дякуємо за вашу підтримку ❤️"
+
+about:
+  content: >
+    # Про IT-Tools
+
+    Цей чудовий вебсайт, створений з ❤ [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about), агрегує корисні інструменти для розробників і людей, які працюють в сфері IT. Якщо вам це корисно, будь ласка, поділіться цим з людьми, які, на вашу думку, також можуть знайти його корисним, і не забудьте додати його до закладок у вашій панелі швидкого доступу!
+
+    IT Tools є відкритим програмним забезпеченням (під ліцензією GPL-3.0) і безкоштовним, і завжди буде таким, але мені коштує гроші для хостингу і продовження доменного імені. Якщо ви хочете підтримати мою роботу і підтримати мене у додаванні нових інструментів, розгляньте можливість підтримки, [спонсоруючи мене](https://www.buymeacoffee.com/cthmsst).
+
+    ## Технології
+
+    IT Tools виконаний на Vue.js (Vue 3) з використанням бібліотеки компонентів Naive UI і розгортаний за допомогою Vercel. У деяких інструментах використовуються сторонні відкриті бібліотеки, повний список яких ви можете знайти в файлі [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json) репозиторію.
+
+    ## Знайшли баг? Відсутній інструмент?
+
+    Якщо вам потрібен інструмент, якого наразі немає тут, і ви вважаєте, що він може бути корисним, ви можете подати запит на додавання функції в [розділі проблем](https://github.com/CorentinTh/it-tools/issues/new/choose) у репозиторії GitHub.
+
+    А якщо ви знайшли баг або щось не працює, як очікувалося, будь ласка, подайте звіт про баг в [розділі проблем](https://github.com/CorentinTh/it-tools/issues/new/choose) у репозиторії GitHub.
+
+404:
+  notFound: '404 Сторінка не знайдена'
+  sorry: 'Вибачте, ця сторінка, схоже, не існує'
+  maybe: 'Можливо, кеш робить хитрощі, спробуйте примусово оновити сторінку?'
+  backHome: 'Повернутися на головну'
+favoriteButton:
+  remove: 'Вилучити з обраних'
+  add: 'Додати до обраних'
+toolCard:
+  new: Новий
+search:
+  label: Пошук
+tools:
+  categories:
+    favorite-tools: 'Ваші улюблені інструменти'
+    crypto: Крипта
+    converter: Конвертер
+    web: Веб
+    images and videos: 'Зображення та відео'
+    development: Розробка
+    network: Мережа
+    math: Математика
+    measurement: Вимірювання
+    text: Текст
+    data: Дані
+
+  password-strength-analyser:
+    title: 'Аналізатор надійності пароля'
+    description: 'Визначайте надійність свого пароля за допомогою аналізатора, що працює лише в браузері, та отримуйте оцінку часу, потрібного для його зламу.'
+
+  chronometer:
+    title: 'Хронометр'
+    description: 'Відстежуйте тривалість будь-якого процесу. По суті це простий хронометр з базовими можливостями.'
+
+  token-generator:
+    title: 'Генератор токенів'
+    description: 'Створюйте випадкові рядки з потрібних символів: великі й малі літери, цифри та/або спеціальні символи.'
+
+    uppercase: 'Великі літери (ABC...)'
+    lowercase: 'Малі літери (abc...)'
+    numbers: 'Цифри (123...)'
+    symbols: 'Символи (!-;...)'
+    length: 'Довжина'
+    tokenPlaceholder: 'Токен...'
+    copied: 'Токен скопійовано в буфер обміну'
+    button:
+      copy: 'Копіювати'
+      refresh: 'Оновити'
+
+  percentage-calculator:
+    title: 'Калькулятор відсотків'
+    description: 'Легко обчислюйте відсотки від одного значення до іншого або з відсотка до значення.'
+
+  svg-placeholder-generator:
+    title: 'Генератор SVG-заглушок'
+    description: 'Генеруйте SVG-зображення для використання як заглушки у ваших застосунках.'
+
+  json-to-csv:
+    title: 'JSON у CSV'
+    description: 'Конвертуйте JSON у CSV з автоматичним визначенням заголовків.'
+
+  camera-recorder:
+    title: 'Запис з камери'
+    description: 'Робіть фото або записуйте відео з вашої вебкамери чи камери.'
+
+  keycode-info:
+    title: 'Інформація про keycode'
+    description: 'Дізнайтеся JavaScript keycode, code, location та модифікатори будь-якої натиснутої клавіші.'
+
+  emoji-picker:
+    title: 'Вибір емодзі'
+    description: 'Легко копіюйте емодзі та отримуйте їхні значення Unicode і кодові точки.'
+
+  color-converter:
+    title: 'Конвертер кольорів'
+    description: 'Конвертуйте кольори між форматами hex, rgb, hsl та назвами CSS.'
+
+  bcrypt:
+    title: 'Bcrypt'
+    description: 'Хешуйте та порівнюйте рядки за допомогою bcrypt — функції хешування паролів на основі шифру Blowfish.'
+
+  crontab-generator:
+    title: 'Генератор crontab'
+    description: 'Перевіряйте та генеруйте crontab і отримуйте зручний для читання опис розкладу.'
+
+  http-status-codes:
+    title: 'Коди стану HTTP'
+    description: 'Список усіх кодів стану HTTP, їхніх назв та значень.'
+
+  sql-prettify:
+    title: 'Форматування SQL'
+    description: 'Форматуйте та робіть ваші SQL-запити більш читабельними онлайн (підтримує різні діалекти SQL).'
+
+  benchmark-builder:
+    title: 'Конструктор бенчмарків'
+    description: 'Легко порівнюйте час виконання задач за допомогою простого онлайн-конструктора бенчмарків.'
+
+  git-memo:
+    title: 'Шпаргалка Git'
+    description: 'Отримайте швидкий доступ до найпоширеніших команд Git у вигляді зручної шпаргалки.'
+
+  slugify-string:
+    title: 'Перетворення в slug'
+    description: 'Перетворюйте рядок у безпечний для URL, імен файлів та ідентифікаторів формат (slug).'
+
+  encryption:
+    title: 'Шифрування / дешифрування тексту'
+    description: 'Шифруйте відкритий текст та дешифруйте зашифрований, використовуючи алгоритми на кшталт AES, TripleDES, Rabbit або RC4.'
+
+  random-port-generator:
+    title: 'Генератор випадкових портів'
+    description: 'Генеруйте випадкові номери портів поза діапазоном «відомих» портів (0–1023).'
+
+  yaml-prettify:
+    title: 'Форматування YAML'
+    description: 'Приводьте YAML-рядок до охайного, зручного для читання формату.'
+
+  eta-calculator:
+    title: 'Калькулятор ETA'
+    description: 'Калькулятор ETA (орієнтовного часу завершення) для визначення приблизного часу закінчення задачі, наприклад завантаження файлу.'
+
+  roman-numeral-converter:
+    title: 'Конвертер римських чисел'
+    description: 'Конвертуйте римські числа у звичайні числа та навпаки.'
+
+  hmac-generator:
+    title: 'Генератор HMAC'
+    description: 'Обчислюйте код автентифікації повідомлень на основі хешу (HMAC) з використанням секретного ключа та обраної хеш-функції.'
+
+  bip39-generator:
+    title: 'Генератор пароля BIP39'
+    description: 'Генеруйте парольну фразу BIP39 з наявної чи випадкової мнемоніки або отримуйте мнемоніку з фрази.'
+
+  base64-file-converter:
+    title: 'Конвертер файлів Base64'
+    description: 'Конвертуйте рядок, файл або зображення в Base64-подання.'
+
+  list-converter:
+    title: 'Конвертер списків'
+    description: 'Обробляйте табличні дані та застосовуйте до кожного рядка різні перетворення (транспозиція, додавання префікса/суфікса, реверс, сортування, приведення до нижнього регістру, обрізання тощо).'
+
+  base64-string-converter:
+    title: 'Конвертер рядків Base64'
+    description: 'Кодуйте та декодуйте рядки у Base64-формат.'
+
+  toml-to-yaml:
+    title: 'TOML у YAML'
+    description: 'Розбирайте та конвертуйте TOML у YAML.'
+
+  math-evaluator:
+    title: 'Обчислювач виразів'
+    description: 'Калькулятор для обчислення математичних виразів з підтримкою функцій sqrt, cos, sin, abs тощо.'
+
+  json-to-yaml-converter:
+    title: 'Конвертер JSON у YAML'
+    description: 'Легко конвертуйте JSON у YAML за допомогою онлайн-конвертера.'
+
+  url-parser:
+    title: 'Розбір URL'
+    description: 'Розбирайте URL-адресу на окремі частини (протокол, origin, параметри, порт, ім’я користувача/пароль тощо).'
+
+  iban-validator-and-parser:
+    title: 'Перевірка та розбір IBAN'
+    description: 'Перевіряйте IBAN-номери та отримуйте країну, BBAN, інформацію про QR-IBAN і зручний для читання формат.'
+
+  user-agent-parser:
+    title: 'Розбір user-agent'
+    description: 'Визначайте та аналізуйте браузер, рушій, ОС, CPU та тип/модель пристрою за рядком user-agent.'
+
+  numeronym-generator:
+    title: 'Генератор нумеронімів'
+    description: 'Нумеронім — це слово, де число використовується як частина скорочення. Наприклад, «i18n» — нумеронім слова «internationalization», де 18 — кількість букв між i та n.'
+
+  case-converter:
+    title: 'Конвертер регістру'
+    description: 'Змінюйте регістр рядка та обирайте між різними форматами написання.'
+
+  html-entities:
+    title: 'Екранування HTML-сутностей'
+    description: "Екрануйте або повертайте HTML-сутності (замінюйте символи на кшталт <, >, &, \" та ' на їх HTML-версії)."
+
+  json-prettify:
+    title: 'Форматування JSON'
+    description: 'Приводьте JSON-рядок до зручного, читабельного формату.'
+
+  docker-run-to-docker-compose-converter:
+    title: 'Конвертер docker run → docker-compose'
+    description: 'Перетворюйте команди «docker run» у файли docker-compose.'
+
+  mac-address-lookup:
+    title: 'Пошук MAC-адреси'
+    description: 'Знаходьте виробника й постачальника пристрою за його MAC-адресою.'
+
+  mime-types:
+    title: 'MIME-типи'
+    description: 'Конвертуйте MIME-типи у розширення файлів і навпаки.'
+
+  toml-to-json:
+    title: 'TOML у JSON'
+    description: 'Розбирайте та конвертуйте TOML у JSON.'
+
+  lorem-ipsum-generator:
+    title: 'Генератор Lorem ipsum'
+    description: 'Генеруйте текст Lorem ipsum для використання як заповнювач без змісту.'
+
+  qrcode-generator:
+    title: 'Генератор QR-коду'
+    description: 'Генеруйте та завантажуйте QR-коди для URL-адрес або звичайного тексту, налаштовуючи колір фону та елементів.'
+
+  wifi-qrcode-generator:
+    title: 'Генератор Wi-Fi QR-коду'
+    description: 'Створюйте та завантажуйте QR-коди для швидкого підключення до Wi-Fi-мереж.'
+
+  xml-formatter:
+    title: 'Форматування XML'
+    description: 'Форматуйте XML-рядок у зручний для читання вигляд.'
+
+  temperature-converter:
+    title: 'Конвертер температур'
+    description: 'Конвертуйте значення температури між шкалами Кельвіна, Цельсія, Фаренгейта, Ранкіна, Деліля, Ньютона, Реомюра та Рьомера.'
+
+  chmod-calculator:
+    title: 'Калькулятор chmod'
+    description: 'Обчислюйте права доступу та команди chmod за допомогою онлайн-калькулятора.'
+
+  rsa-key-pair-generator:
+    title: 'Генератор пари ключів RSA'
+    description: 'Генеруйте нову випадкову пару приватного та публічного ключів RSA у форматі PEM.'
+
+  html-wysiwyg-editor:
+    title: 'HTML-редактор WYSIWYG'
+    description: 'Онлайн WYSIWYG-редактор з багатим функціоналом, який одразу генерує HTML-код вмісту.'
+
+  yaml-to-toml:
+    title: 'YAML у TOML'
+    description: 'Розбирайте та конвертуйте YAML у TOML.'
+
+  mac-address-generator:
+    title: 'Генератор MAC-адрес'
+    description: 'Вкажіть кількість та префікс — будуть згенеровані MAC-адреси у вибраному регістрі (верхній/нижчий).'
+
+  json-diff:
+    title: 'Порівняння JSON'
+    description: 'Порівнюйте два JSON-об’єкти та отримуйте різницю між ними.'
+
+  jwt-parser:
+    title: 'Розбір JWT'
+    description: 'Розбирайте та декодуйте JSON Web Token (JWT) і переглядайте його вміст.'
+
+  date-converter:
+    title: 'Конвертер дати й часу'
+    description: 'Конвертуйте дату й час між різними форматами.'
+
+  phone-parser-and-formatter:
+    title: 'Розбір і форматування телефонів'
+    description: 'Аналізуйте, перевіряйте та форматуйте номери телефонів; отримуйте інформацію про код країни, тип тощо.'
+
+  ipv4-subnet-calculator:
+    title: 'Калькулятор підмереж IPv4'
+    description: 'Аналізуйте IPv4 CIDR-блоки та отримуйте всю потрібну інформацію про підмережу.'
+
+  og-meta-generator:
+    title: 'Генератор Open Graph мета-тегів'
+    description: 'Генеруйте HTML-метатеги Open Graph та для соцмереж для вашого сайту.'
+
+  ipv6-ula-generator:
+    title: 'Генератор IPv6 ULA'
+    description: 'Генеруйте локальні, не маршрутизовані IPv6-адреси для вашої мережі відповідно до RFC4193.'
+
+  hash-text:
+    title: 'Хешування тексту'
+    description: 'Хешуйте текстовий рядок потрібною функцією: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 або RIPEMD160.'
+
+  json-to-toml:
+    title: 'JSON у TOML'
+    description: 'Розбирайте та конвертуйте JSON у TOML.'
+
+  device-information:
+    title: 'Інформація про пристрій'
+    description: 'Отримуйте інформацію про поточний пристрій (розмір екрана, коефіцієнт пікселів, user-agent тощо).'
+
+  pdf-signature-checker:
+    title: 'Перевірка підпису PDF'
+    description: 'Перевіряйте підписи PDF-файлу та дізнавайтеся, чи змінювався його вміст після підписання.'
+
+  json-minify:
+    title: 'Мініфікація JSON'
+    description: 'Мініфікуйте та стискайте JSON, видаляючи зайві пробіли.'
+
+  ulid-generator:
+    title: 'Генератор ULID'
+    description: 'Генеруйте випадкові ULID-ідентифікатори (Universally Unique Lexicographically Sortable Identifier).'
+
+  string-obfuscator:
+    title: 'Обфускатор рядків'
+    description: 'Обфускуйте рядок (секрет, IBAN, токен тощо), щоб ним можна було ділитися й впізнавати без розкриття вмісту.'
+
+  base-converter:
+    title: 'Конвертер систем числення'
+    description: 'Конвертуйте числа між різними системами числення (десяткова, шістнадцяткова, двійкова, вісімкова, base64 тощо).'
+
+  yaml-to-json-converter:
+    title: 'Конвертер YAML у JSON'
+    description: 'Конвертуйте YAML у JSON за допомогою онлайн-конвертера.'
+
+  uuid-generator:
+    title: 'Генератор UUID'
+    description: 'UUID (Universally Unique Identifier) — це 128-бітове число для ідентифікації даних у комп’ютерних системах. Кількість можливих UUID становить 16^32, тобто 2^128 (~3,4×10^38 — дуже багато!).'
+
+  ipv4-address-converter:
+    title: 'Конвертер IPv4-адрес'
+    description: 'Конвертуйте IP-адресу в десятковий, двійковий, шістнадцятковий формат або навіть у її IPv6-подання.'
+
+  text-statistics:
+    title: 'Статистика тексту'
+    description: 'Отримуйте статистику тексту: кількість символів, слів, розмір у байтах тощо.'
+
+  text-to-nato-alphabet:
+    title: 'Текст у фонетичний алфавіт НАТО'
+    description: 'Перетворюйте текст на фонетичний алфавіт НАТО для голосової передачі.'
+
+  basic-auth-generator:
+    title: 'Генератор Basic Auth'
+    description: 'Генеруйте заголовок базової авторизації (Basic Auth) у Base64 з імені користувача та пароля.'
+
+  text-to-unicode:
+    title: 'Текст ↔ Unicode'
+    description: 'Розбирайте та конвертуйте текст в Unicode і назад.'
+
+  ipv4-range-expander:
+    title: 'Розширювач діапазону IPv4'
+    description: 'На основі початкової та кінцевої IPv4-адрес обчислює відповідну підмережу та її CIDR-нотацію.'
+
+  text-diff:
+    title: 'Порівняння текстів'
+    description: 'Порівнюйте два тексти та переглядайте різницю між ними.'
+
+  otp-generator:
+    title: 'Генератор OTP-кодів'
+    description: 'Генеруйте та перевіряйте одноразові паролі (OTP), що базуються на часі, для багатофакторної автентифікації.'
+
+  url-encoder:
+    title: 'Кодування/декодування URL'
+    description: 'Кодуйте текст у формат URL (percent-encoded) або декодуйте його з цього формату.'
+
+  text-to-binary:
+    title: 'Текст у двійковий ASCII'
+    description: 'Конвертуйте текст у його двійкове ASCII-подання та назад.'

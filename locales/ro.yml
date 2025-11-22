@@ -1,0 +1,350 @@
+home:
+  categories:
+    newestTools: Cele mai noi unelte
+    favoriteTools: 'Uneltele tale preferate'
+    allTools: 'Toate uneltele'
+    favoritesDndToolTip: 'Trage și lasă pentru a reordona favoritele'
+  subtitle: 'Unelte utile pentru dezvoltatori'
+  toggleMenu: 'Comută meniul'
+  home: Acasă
+  uiLib: 'Biblioteca UI'
+  support: 'Susține dezvoltarea IT-Tools'
+  buyMeACoffee: 'Cumpără-mi o cafea'
+  follow:
+    title: 'Îți plac IT-Tools?'
+    p1: 'Dă-ne un star pe'
+    githubRepository: 'Repozitoriu GitHub IT-Tools'
+    p2: 'sau urmează-ne pe'
+    twitterXAccount: 'Cont X IT-Tools'
+    thankYou: 'Mulțumim!'
+  nav:
+    github: 'Repozitoriu GitHub'
+    githubRepository: 'Repozitoriu GitHub IT-Tools'
+    twitterX: 'Cont X'
+    twitterXAccount: 'Cont X IT Tools'
+    about: 'Despre IT-Tools'
+    aboutLabel: 'Despre'
+    darkMode: 'Mod întunecat'
+    lightMode: 'Mod luminos'
+    mode: 'Comută între modurile întunecat/ luminos'
+popup:
+  support: "Suport"
+  donateTitle: "Susține prin Binance"
+  donateId: "Copiază ID-ul Binance"
+  copied: "Copiat!"
+thankYou: "Mulțumim pentru susținere ❤️"
+
+about:
+  content: >
+    # Despre IT-Tools
+
+    Acest site minunat, realizat cu ❤ de [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about), adună unelte utile pentru dezvoltatori și persoane care lucrează în IT. Dacă îl găsești util, te rugăm să-l împărtășești cu persoanele care ar putea să-l găsească la fel de util și nu uita să-l salvezi în bara ta de comenzi rapide!
+
+    IT Tools este open-source (sub licența GPL-3.0) și gratuit și va rămâne așa pentru totdeauna, dar mă costă bani pentru a-l găzdui și pentru a reînnoi domeniul. Dacă dorești să susții munca mea și să mă încurajezi să adaug mai multe unelte, te rog să iei în considerare susținerea prin [sponsorizare](https://www.buymeacoffee.com/cthmsst).
+
+    ## Tehnologii
+
+    IT Tools este realizat în Vue.js (Vue 3) cu biblioteca de componente Naive UI și este găzduit și continuu implementat de Vercel. Unele unelte utilizează biblioteci open-source de la terți, iar lista completă poate fi găsită în fișierul [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json) din repo.
+
+    ## Ai găsit o eroare? Lipsește o unealtă?
+
+    Dacă ai nevoie de o unealtă care nu este încă prezentă aici și crezi că ar putea fi utilă, poți trimite o solicitare de funcționalitate în secțiunea [issues](https://github.com/CorentinTh/it-tools/issues/new/choose) din repo-ul GitHub.
+
+    Și dacă ai găsit o eroare sau ceva nu funcționează cum te aștepți, te rog să depui un raport de eroare în secțiunea [issues](https://github.com/CorentinTh/it-tools/issues/new/choose) din repo-ul GitHub.
+
+404:
+  notFound: '404 Nu s-a găsit'
+  sorry: 'Ne pare rău, această pagină nu pare să existe'
+  maybe: 'Poate că memoria cache face probleme, încearcă să o forțezi să se reîncarce.'
+  backHome: 'Înapoi acasă'
+favoriteButton:
+  remove: 'Elimină din favorite'
+  add: 'Adaugă la favorite'
+toolCard:
+  new: Nou
+search:
+  label: Căutare
+tools:
+  categories:
+    favorite-tools: 'Uneltele tale preferate'
+    crypto: Cripto
+    converter: Converter
+    web: Web
+    images and videos: 'Imagini și video'
+    development: Dezvoltare
+    network: Rețea
+    math: Matematică
+    measurement: Măsurători
+    text: Text
+    data: Date
+
+  password-strength-analyser:
+    title: Analizor de putere a parolei
+    description: Descoperă puterea parolei tale cu acest analizor de putere a parolei ce funcționează doar pe client și estimare a timpului de spargere.
+
+  chronometer:
+    title: Cronometru
+    description: Monitorizează durata unui eveniment. Practic un cronometru cu funcții simple.
+
+  token-generator:
+    title: Generator de tokeni
+    description: Generează un șir aleatoriu cu caracterele dorite, litere mari sau mici, cifre și/sau simboluri.
+
+    uppercase: Litere mari (ABC...)
+    lowercase: Litere mici (abc...)
+    numbers: Cifre (123...)
+    symbols: Simboluri (!-;...)
+    length: Lungime
+    tokenPlaceholder: 'Token...'
+    copied: Token copiat în clipboard
+    button:
+      copy: Copiază
+      refresh: Reîmprospătează
+
+  percentage-calculator:
+    title: Calculator de procente
+    description: Calculează ușor procentele dintr-o valoare într-o altă valoare sau dintr-un procent într-o valoare.
+
+  svg-placeholder-generator:
+    title: Generator de placeholdere SVG
+    description: Generează imagini SVG de folosit ca placeholdere în aplicațiile tale.
+
+  json-to-csv:
+    title: JSON la CSV
+    description: Convertește JSON în CSV cu detectare automată a capului de tabel.
+
+  camera-recorder:
+    title: Recorder pentru cameră
+    description: Fă o poză sau înregistrează un video de la webcam-ul sau camera ta.
+
+  keycode-info:
+    title: Informații despre keycode
+    description: Găsește keycode-ul JavaScript, codul, locația și modificatoarele oricărei taste apăsate.
+
+  emoji-picker:
+    title: Selector de emoji
+    description: Copiază și lipește ușor emoji-uri și obține valoarea unicode și a punctului de cod pentru fiecare emoji.
+
+  color-converter:
+    title: Converter de culori
+    description: Convertește culorile între diferite formate (hex, rgb, hsl și denumire css)
+
+  bcrypt:
+    title: Bcrypt
+    description: Hash și compară șiruri de text folosind bcrypt. Bcrypt este o funcție de hashing a parolelor bazată pe cifra Blowfish.
+
+  crontab-generator:
+    title: Generator de crontab
+    description: Validează și generează crontab și obține o descriere ușor de citit a programului cron.
+
+  http-status-codes:
+    title: Coduri de status HTTP
+    description: Lista tuturor codurilor de status HTTP, denumirea lor și semnificația acestora.
+
+  sql-prettify:
+    title: Îmbunătățire și formatare SQL
+    description: Formatează și îmbunătățește online interogările tale SQL (suportă diferite dialecte SQL).
+
+  benchmark-builder:
+    title: Constructor de benchmark
+    description: Compară ușor timpul de execuție al sarcinilor cu acest foarte simplu constructor de benchmark online.
+
+  git-memo:
+    title: Cheatsheet Git
+    description: Git este un software de gestionare a versiunilor descentralizat. Cu această cheatsheet, vei avea acces rapid la cele mai comune comenzi git.
+
+  slugify-string:
+    title: Slugify șir
+    description: Fă un șir sigur pentru URL, nume de fișier și ID.
+
+  encryption:
+    title: Criptează / decriptează text
+    description: Criptează text clar și decriptează ciphertext folosind algoritmi criptografici precum AES, TripleDES, Rabbit sau RC4.
+
+  random-port-generator:
+    title: Generator de porturi aleatorii
+    description: Generează numere de port aleatorii în afacerea intervalului de porturi "cunoscute" (0-1023).
+
+  yaml-prettify:
+    title: Îmbunătățire și formatare YAML
+    description: Îmbunătățește-ți șirul YAML într-un format ușor de citit de către om.
+
+  eta-calculator:
+    title: Calculator ETA
+    description: Un calculator ETA (Estimated Time of Arrival) pentru a determina timpul estimat de finalizare a unei sarcini, de exemplu, timpul de finalizare și durata unui download de fișier.
+
+  roman-numeral-converter:
+    title: Converter de numerale romane
+    description: Convertește numeralele romane în numere și numere în numerale romane.
+
+  hmac-generator:
+    title: Generator HMAC
+    description: Calculează un cod de autentificare al mesajului bazat pe hash (HMAC) folosind o cheie secretă și funcția ta de hashing preferată.
+
+  bip39-generator:
+    title: Generator de fraze de tip BIP39
+    description: Generează o frază BIP39 dintr-o mnemonică existentă sau aleatorie, sau obține mnemonică din fraza respectivă.
+
+  base64-file-converter:
+    title: Converter de fișiere Base64
+    description: Convertește un șir, fișier sau imagine în reprezentarea sa Base64.
+
+  list-converter:
+    title: Converter de liste
+    description: Această unealtă poate procesa date pe bază de coloane și aplica diferite modificări (transpunere, adăugare prefix și sufix, inversarea listei, sortarea listei, conversie în litere mici, tăierea valorilor) fiecărei linii.
+
+  base64-string-converter:
+    title: Encoder/Decoder Base64 pentru șiruri
+    description: Codifică și decodifică simplu șiruri în și din reprezentarea lor Base64.
+
+  toml-to-yaml:
+    title: TOML la YAML
+    description: Procesează și convertește TOML în YAML.
+
+  math-evaluator:
+    title: Evaluator matematic
+    description: Un calculator pentru evaluarea expresiilor matematice. Poți folosi funcții ca sqrt, cos, sin, abs etc.
+
+  json-to-yaml-converter:
+    title: Converter JSON la YAML
+    description: Convertește ușor JSON în YAML cu acest converter online live.
+
+  url-parser:
+    title: Parser URL
+    description: Procesează un URL în părțile sale constitutive (protocol, origine, parametri, port, username-parola, ...).
+
+  iban-validator-and-parser:
+    title: Validator și parser IBAN
+    description: Validează și procesează numerele IBAN. Verifică dacă un IBAN este valid și obține țara, BBAN, dacă este un QR-IBAN și formatul IBAN prietenos.
+
+  user-agent-parser:
+    title: Parser User-Agent
+    description: Detectează și procesează browserul, engine-ul, OS-ul, CPU-ul și tipul/modelul dispozitivului dintr-un șir user-agent.
+
+  numeronym-generator:
+    title: Generator numeronim
+    description: Un numeronim este un cuvânt în care un număr este folosit pentru a forma o abreviere. De exemplu, "i18n" este un numeronim pentru "internationalization", unde 18 reprezintă numărul de litere între primul "i" și ultimul "n".
+
+  case-converter:
+    title: Converter de cazuri
+    description: Transformă cazurile unui șir și alege între diferite formate.
+
+  html-entities:
+    title: Escape entități HTML
+    description: Escape sau unescape entitățile HTML (înlocuiește caracterele precum <,>, &, " și \' cu versiunea lor HTML).
+
+  json-prettify:
+    title: Îmbunătățire și formatare JSON
+    description: Îmbunătățește-ți șirul JSON într-un format ușor de citit de către om.
+
+  docker-run-to-docker-compose-converter:
+    title: Docker run la Docker compose converter
+    description: Transformă comenzile "docker run" în fișiere docker-compose!
+
+  mac-address-lookup:
+    title: Căutare MAC adresă
+    description: Găsește furnizorul și producătorul unui dispozitiv după adresa sa MAC.
+
+  mime-types:
+    title: Tipuri MIME
+    description: Convertește tipurile MIME în extensii de fișiere și invers.
+
+  toml-to-json:
+    title: TOML la JSON
+    description: Procesează și convertește TOML în JSON.
+
+  lorem-ipsum-generator:
+    title: Generator Lorem Ipsum
+    description: Lorem ipsum este un text de substituție folosit frecvent pentru a demonstra forma vizuală a unui document sau tip de font, fără a depinde de conținut semnificativ.
+
+  qrcode-generator:
+    title: Generator de coduri QR
+    description: Generează și descarcă un cod QR pentru un URL (sau simplu text), și personalizează culorile de fundal și de prim-plan.
+
+  wifi-qrcode-generator:
+    title: Generator de coduri QR pentru WiFi
+    description: Generează și descarcă coduri QR pentru conexiuni rapide la rețele WiFi.
+
+  xml-formatter:
+    title: Formatter XML
+    description: Îmbunătățește-ți șirul XML într-un format ușor de citit de către om.
+
+  temperature-converter:
+    title: Converter temperatură
+    description: Conversia temperaturii pentru Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur și Rømer.
+
+  chmod-calculator:
+    title: Calculator chmod
+    description: Calculează permisiunile și comenzile chmod cu acest calculator online chmod.
+
+  rsa-key-pair-generator:
+    title: Generator de perechi de chei RSA
+    description: Generează o pereche de chei RSA private și publice noi în format PEM.
+
+  html-wysiwyg-editor:
+    title: Editor HTML WYSIWYG
+    description: Editor HTML WYSIWYG online, bogat în funcții, care generează imediat codul sursă al conținutului.
+
+  yaml-to-toml:
+    title: YAML la TOML
+    description: Procesează și convertește YAML în TOML.
+
+  mac-address-generator:
+    title: Generator de adrese MAC
+    description: Introduceți cantitatea și prefixul. Adresele MAC vor fi generate în cazul dorit (litere mari sau mici).
+
+  json-diff:
+    title: Diferență JSON
+    description: Compară două obiecte JSON și obține diferențele dintre ele.
+
+  jwt-parser:
+    title: Parser JWT
+    description: Procesează și decodează JSON Web Token (JWT) și afișează conținutul acestuia.
+
+  date-converter:
+    title: Converter de dată și oră
+    description: Convertește data și ora în diferite formate.
+
+  phone-parser-and-formatter:
+    title: Parser și formatter pentru numere de telefon
+    description: Procesează, validează și formatează numerele de telefon. Obține informații despre numărul de telefon, precum codul țării, tipul etc.
+
+  ipv4-subnet-calculator:
+    title: Calculator subnet IPv4
+    description: Procesează blocurile CIDR IPv4 și obține toate informațiile necesare despre subnetul tău.
+
+  og-meta-generator:
+    title: Generator metataguri Open Graph
+    description: Generează metataguri Open Graph și sociale HTML pentru site-ul tău.
+
+  ipv6-ula-generator:
+    title: Generator IPv6 ULA
+    description: Generează propriile adrese IP locale, non-routabile pentru rețeaua ta conform RFC4193.
+
+  hash-text:
+    title: Hash text
+    description: 'Hash-uiți un șir de text folosind funcția de care ai nevoie: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 sau RIPEMD160.'
+
+  json-to-toml:
+    title: JSON la TOML
+    description: Procesează și convertește JSON în TOML.
+
+  device-information:
+    title: Informații despre dispozitiv
+    description: Obține informații despre dispozitivul tău curent (dimensiunea ecranului, raportul de pixeli, user-agent, ...).
+
+  pdf-signature-checker:
+    title: Verificator semnătura PDF
+    description: Verifică semnăturile unui fișier PDF. Un fișier PDF semnat conține una sau mai multe semnături care pot fi utilizate pentru a determina dacă conținutul a fost modificat de când fișierul a fost semnat.
+
+  json-minify:
+    title: Minificare JSON
+    description: Minifică și comprimați JSON-ul tău prin eliminarea spațiilor albe inutile.
+
+  ulid-generator:
+    title: Generator ULID
+    description: Generează un identificator unic universal ordonabil lexicografic (ULID).
+
+  string-obfuscator:
+    title: Obfuscator de șiruri
+    description: Obfuscă un șir (cum ar fi un secret, un IBAN sau un token) pentru a-l face partajabil și identificabil fără a-i dezvălui conținutul.

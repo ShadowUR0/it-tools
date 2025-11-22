@@ -1,0 +1,323 @@
+home:
+  categories:
+    newestTools: 최신 도구
+    favoriteTools: 당신이 가장 좋아하는 도구
+    allTools: 모든 도구
+    favoritesDndToolTip: 끌어서 놓아 즐겨찾기 순서를 바꾸세요
+  subtitle: 개발자를 위한 편리한 도구
+  toggleMenu: 토글 메뉴
+  home: 집
+  uiLib: UI 라이브러리
+  support: IT 도구 개발 지원
+  buyMeACoffee: 나에게 커피를 사다
+  follow:
+    title: 도구가 마음에 드시나요?
+    p1: 우리에게 별점을 주세요
+    githubRepository: IT 도구 GitHub 저장소
+    p2: 아니면 우리를 팔로우하세요
+    twitterXAccount: IT-Tools X 계정
+    thankYou: 감사합니다!
+  nav:
+    github: GitHub 저장소
+    githubRepository: IT 도구 GitHub 저장소
+    twitterX: X 계정
+    twitterXAccount: IT 도구 X 계정
+    about: IT 도구 소개
+    aboutLabel: 에 대한
+    darkMode: 다크 모드
+    lightMode: 라이트 모드
+    mode: 어둡게/밝게 모드 전환
+popup:
+  support: 지원하다
+  donateTitle: 바이낸스를 통한 지원
+  donateId: 바이낸스 ID 복사
+  copied: 복사되었습니다!
+  thankYou: 여러분의 지원에 감사드립니다 ❤️
+about:
+  content: '# IT 도구 소개
+
+    [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about)이 ❤로 만든 이 멋진 웹사이트는 개발자와 IT 분야에 종사하는 사람들에게 유용한 도구를 모아 놓은 것입니다.유용하다고 생각되면 유용하다고 생각하는 사람들과 자유롭게 공유하고 단축바에 북마크하는 것을 잊지 마세요!
+
+    IT 도구는 오픈 소스(GPL-3.0 라이선스에 따라)이고 무료이며 앞으로도 그럴 것입니다. 하지만 도메인 이름을 호스팅하고 갱신하려면 비용이 듭니다.내 작업을 지원하고 더 많은 도구를 추가하도록 격려하고 싶다면 [저를 후원](https://www.buymeacoffee.com/cthmsst)하여 지원해 보세요.
+
+    ## 기술
+
+    IT 도구는 Naive UI 구성 요소 라이브러리를 사용하여 Vue.js(Vue 3)로 만들어지며 Vercel에서 호스팅되고 지속적으로 배포됩니다.일부 도구에서는 타사 오픈 소스 라이브러리가 사용됩니다. 저장소의 [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json) 파일에서 전체 목록을 찾을 수 있습니다.
+
+    ## 버그를 발견하셨나요?도구가 없나요?
+
+    현재 여기에 없는 도구가 필요하고 유용할 수 있다고 생각하는 경우 GitHub 저장소의 [문제 섹션](https://github.com/CorentinTh/it-tools/issues/new/choose)에서 기능 요청을 제출하실 수 있습니다.
+
+    버그를 발견했거나 예상대로 작동하지 않는 경우 GitHub 저장소의 [문제 섹션](https://github.com/CorentinTh/it-tools/issues/new/choose)에 버그 보고서를 제출해 주세요.'
+404:
+  notFound: 404 찾을 수 없음
+  sorry: 죄송합니다. 이 페이지는 존재하지 않는 것 같습니다.
+  maybe: 캐시가 까다로운 작업을 수행하고 있는 것일 수도 있습니다. 강제 새로고침을 시도해 보세요.
+  backHome: 집으로 돌아가기
+favoriteButton:
+  remove: 즐겨찾기에서 제거
+  add: 즐겨찾기에 추가
+toolCard:
+  new: 새로운
+search:
+  label: 찾다
+tools:
+  categories:
+    favorite-tools: 당신이 가장 좋아하는 도구
+    crypto: 암호화폐
+    converter: 변환기
+    web: 편물
+    images and videos: 이미지 및 비디오
+    development: 개발
+    network: 회로망
+    math: 수학
+    measurement: 측정
+    text: 텍스트
+    data: 데이터
+  password-strength-analyser:
+    title: 비밀번호 강도 분석기
+    description: 이 클라이언트 전용 비밀번호 강도 분석기와 크랙 시간 추정 도구를 사용하여 비밀번호의 강도를 알아보세요.
+  chronometer:
+    title: 메트로놈
+    description: 사물의 지속 시간을 모니터링합니다.기본적으로 간단한 크로노미터 기능을 갖춘 크로노미터입니다.
+  token-generator:
+    title: 토큰 생성기
+    description: 원하는 문자, 대문자 또는 소문자, 숫자 및/또는 기호를 사용하여 임의의 문자열을 생성합니다.
+    uppercase: 대문자(ABC...)
+    lowercase: 소문자(abc...)
+    numbers: 숫자(123...)
+    symbols: 기호(!-;...)
+    length: 길이
+    tokenPlaceholder: 토큰은...
+    copied: 토큰이 클립보드에 복사되었습니다.
+    button:
+      copy: 복사
+      refresh: 새로 고치다
+  percentage-calculator:
+    title: 백분율 계산기
+    description: 값에서 다른 값으로 또는 백분율에서 값으로 백분율을 쉽게 계산합니다.
+  svg-placeholder-generator:
+    title: SVG 자리 표시자 생성기
+    description: 애플리케이션에서 자리 표시자로 사용할 SVG 이미지를 생성합니다.
+  json-to-csv:
+    title: JSON을 CSV로
+    description: 자동 헤더 감지를 통해 JSON을 CSV로 변환합니다.
+  camera-recorder:
+    title: 카메라 레코더
+    description: 웹캠이나 카메라에서 사진을 찍거나 비디오를 녹화하세요.
+  keycode-info:
+    title: 키코드 정보
+    description: 누른 키의 자바스크립트 키코드, 코드, 위치 및 수정자를 찾습니다.
+  emoji-picker:
+    title: 이모티콘 선택기
+    description: 이모티콘을 쉽게 복사하여 붙여넣고 각 이모티콘의 유니코드 및 코드 포인트 값을 가져옵니다.
+  color-converter:
+    title: 색상 변환기
+    description: 다양한 형식(16진수, rgb, hsl 및 css 이름) 간 색상 변환
+  image-converter:
+    title: 이미지 형식 변환기
+    description: 브라우저에서 PNG, JPEG, WebP 형식으로 이미지를 변환합니다.
+  bcrypt:
+    title: 비크립트
+    description: bcrypt를 사용하여 텍스트 문자열을 해시하고 비교합니다.Bcrypt는 Blowfish 암호를 기반으로 한 암호 해싱 기능입니다.
+  crontab-generator:
+    title: 크론탭 생성기
+    description: crontab을 검증 및 생성하고 사람이 읽을 수 있는 cron 일정 설명을 가져옵니다.
+  http-status-codes:
+    title: HTTP 상태 코드
+    description: 모든 HTTP 상태 코드, 이름 및 의미 목록입니다.
+  sql-prettify:
+    title: SQL 수정 및 형식
+    description: 온라인으로 SQL 쿼리의 형식을 지정하고 예쁘게 만드세요(다양한 SQL 방언을 지원합니다).
+  benchmark-builder:
+    title: 벤치마크 빌더
+    description: 이 매우 간단한 온라인 벤치마크 빌더를 사용하여 작업 실행 시간을 쉽게 비교할 수 있습니다.
+  git-memo:
+    title: Git 치트시트
+    description: Git은 분산 버전 관리 소프트웨어입니다.이 치트시트를 사용하면 가장 일반적인 git 명령에 빠르게 액세스할 수 있습니다.
+  slugify-string:
+    title: 슬러그파이 문자열
+    description: 문자열 URL, 파일 이름 및 ID를 안전하게 만드세요.
+  encryption:
+    title: 텍스트 암호화/복호화
+    description: AES, TripleDES, Rabbit 또는 RC4와 같은 암호화 알고리즘을 사용하여 일반 텍스트를 암호화하고 암호문을 해독합니다.
+  random-port-generator:
+    title: 랜덤 포트 생성기
+    description: '"알려진" 포트 범위(0-1023)를 벗어나는 임의의 포트 번호를 생성합니다.'
+  yaml-prettify:
+    title: YAML 꾸미기 및 형식 지정
+    description: YAML 문자열을 사람이 읽을 수 있는 친숙한 형식으로 정리하세요.
+  eta-calculator:
+    title: 예상 도착 시간 계산기
+    description: '작업의 대략적인 종료 시간(예: 종료 시간 및 파일 다운로드 기간)을 결정하는 ETA(예상 도착 시간) 계산기입니다.'
+  roman-numeral-converter:
+    title: 로마 숫자 변환기
+    description: 로마 숫자를 숫자로 변환하고 숫자를 로마 숫자로 변환합니다.
+  hmac-generator:
+    title: Hmac 생성기
+    description: 비밀 키와 선호하는 해싱 함수를 사용하여 해시 기반 메시지 인증 코드(HMAC)를 계산합니다.
+  bip39-generator:
+    title: BIP39 암호 생성기
+    description: 기존 또는 임의 니모닉에서 BIP39 암호를 생성하거나 암호에서 니모닉을 가져옵니다.
+  base64-file-converter:
+    title: Base64 파일 변환기
+    description: 문자열, 파일 또는 이미지를 base64 표현으로 변환합니다.
+  list-converter:
+    title: 목록 변환기
+    description: 이 도구는 열 기반 데이터를 처리하고 각 행에 다양한 변경 사항(전치, 접두사 및 접미사 추가, 목록 역순, 목록 정렬, 소문자 값, 값 자르기)을 적용할 수 있습니다.
+  base64-string-converter:
+    title: Base64 문자열 인코더/디코더
+    description: 단순히 문자열을 base64 표현으로 인코딩하고 디코딩하면 됩니다.
+  toml-to-yaml:
+    title: TOML을 YAML로
+    description: TOML을 구문 분석하고 YAML로 변환합니다.
+  math-evaluator:
+    title: 수학 평가자
+    description: 수학적 표현을 평가하기 위한 계산기입니다.sqrt, cos, sin, abs 등과 같은 함수를 사용할 수 있습니다.
+  json-to-yaml-converter:
+    title: JSON을 YAML로 변환기
+    description: 이 온라인 라이브 변환기를 사용하여 JSON을 YAML로 간단히 변환하세요.
+  url-parser:
+    title: URL 파서
+    description: URL을 별도의 구성 부분(프로토콜, 원본, 매개변수, 포트, 사용자 이름-비밀번호 등)으로 구문 분석합니다.
+  iban-validator-and-parser:
+    title: IBAN 유효성 검사기 및 파서
+    description: IBAN 번호를 검증하고 구문 분석합니다.IBAN이 유효한지 확인하고 QR-IBAN 및 IBAN 친화적 형식인 경우 국가 BBAN을 가져옵니다.
+  user-agent-parser:
+    title: 사용자 에이전트 파서
+    description: 사용자 에이전트 문자열에서 브라우저, 엔진, OS, CPU 및 장치 유형/모델을 감지하고 구문 분석합니다.
+  numeronym-generator:
+    title: 숫자 생성기
+    description: 숫자어(numeronym)는 숫자가 약어를 형성하는 데 사용되는 단어입니다.예를 들어, "i18n"은 "internationalization"을 의미하는 수식어입니다. 여기서 18은 단어의 첫 번째 i와 마지막 n 사이의 문자 수를 나타냅니다.
+  case-converter:
+    title: 대소문자 변환기
+    description: 문자열의 대소문자를 변환하고 다양한 형식 중에서 선택하세요.
+  html-entities:
+    title: HTML 엔터티 이스케이프
+    description: HTML 엔터티 이스케이프 또는 이스케이프 취소(<,>, &, " 및 \'와 같은 문자를 해당 HTML 버전으로 대체)
+  json-prettify:
+    title: JSON 예쁘고 형식화
+    description: JSON 문자열을 사람이 읽을 수 있는 친숙한 형식으로 다듬으세요.
+  docker-run-to-docker-compose-converter:
+    title: Docker가 Docker Compose 변환기로 실행됩니다.
+    description: '"docker run" 명령을 docker-compose 파일로 변환합니다!'
+  mac-address-lookup:
+    title: MAC 주소 조회
+    description: MAC 주소로 장치의 공급업체와 제조업체를 찾으세요.
+  mime-types:
+    title: MIME 유형
+    description: MIME 유형을 파일 확장자로 변환하거나 그 반대로 변환합니다.
+  toml-to-json:
+    title: TOML에서 JSON으로
+    description: TOML을 구문 분석하고 JSON으로 변환합니다.
+  lorem-ipsum-generator:
+    title: Lorem 입숨 생성기
+    description: Lorem ipsum은 의미 있는 내용에 의존하지 않고 문서나 서체의 시각적 형태를 보여주기 위해 일반적으로 사용되는 자리 표시자 텍스트입니다.
+  qrcode-generator:
+    title: QR 코드 생성기
+    description: URL(또는 일반 텍스트)에 대한 QR 코드를 생성 및 다운로드하고 배경 및 전경 색상을 사용자 정의하세요.
+  wifi-qrcode-generator:
+    title: WiFi QR 코드 생성기
+    description: WiFi 네트워크에 빠르게 연결하려면 QR 코드를 생성하고 다운로드하세요.
+  xml-formatter:
+    title: XML 포맷터
+    description: XML 문자열을 사람이 읽을 수 있는 친숙한 형식으로 다듬으세요.
+  temperature-converter:
+    title: 온도 변환기
+    description: 켈빈(Kelvin), 섭씨(Celsius), 화씨(Fahrenheit), 랭킨(Rankine), 델리스(Delisle), 뉴턴(Newton), 레오뮈르(Réaumur), 뢰머(Rømer)에 대한 온도 변환입니다.
+  chmod-calculator:
+    title: Chmod 계산기
+    description: 이 온라인 chmod 계산기를 사용하여 chmod 권한과 명령을 계산하세요.
+  rsa-key-pair-generator:
+    title: RSA 키 쌍 생성기
+    description: 새로운 무작위 RSA 개인 및 공개 Pem 인증서 키 쌍을 생성합니다.
+  html-wysiwyg-editor:
+    title: HTML WYSIWYG 편집기
+    description: 컨텐츠의 소스 코드를 즉시 생성하는 기능이 풍부한 온라인 WYSIWYG HTML 편집기입니다.
+  yaml-to-toml:
+    title: YAML을 TOML로
+    description: YAML을 구문 분석하고 TOML로 변환합니다.
+  mac-address-generator:
+    title: MAC 주소 생성기
+    description: 수량과 접두어를 입력하세요.MAC 주소는 선택한 대소문자(대문자 또는 소문자)로 생성됩니다.
+  json-diff:
+    title: JSON 차이점
+    description: 두 개의 JSON 개체를 비교하고 차이점을 알아보세요.
+  jwt-parser:
+    title: JWT 파서
+    description: JSON 웹 토큰(jwt)을 구문 분석 및 디코딩하고 해당 콘텐츠를 표시합니다.
+  date-converter:
+    title: 날짜-시간 변환기
+    description: 날짜와 시간을 다양한 형식으로 변환
+  phone-parser-and-formatter:
+    title: 전화 파서 및 포맷터
+    description: 전화번호를 구문 분석하고 검증하고 형식을 지정합니다.국가 코드, 유형 등과 같은 전화번호에 대한 정보를 얻습니다.
+  ipv4-subnet-calculator:
+    title: IPv4 서브넷 계산기
+    description: IPv4 CIDR 블록을 구문 분석하고 서브넷에 대해 필요한 모든 정보를 얻으십시오.
+  og-meta-generator:
+    title: 오픈 그래프 메타 생성기
+    description: 귀하의 웹사이트에 대한 오픈 그래프 및 소셜 HTML 메타 태그를 생성하십시오.
+  ipv6-ula-generator:
+    title: IPv6 ULA 생성기
+    description: RFC4193에 따라 네트워크에 대한 라우팅 불가능한 로컬 IP 주소를 생성하십시오.
+  hash-text:
+    title: 해시 텍스트
+    description: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 또는 RIPEMD160 등 필요한 기능을 사용하여 텍스트 문자열을 해시합니다.
+  json-to-toml:
+    title: JSON을 TOML로
+    description: JSON을 구문 분석하고 TOML로 변환합니다.
+  device-information:
+    title: 장치 정보
+    description: 현재 장치에 대한 정보를 얻습니다(화면 크기, 픽셀 비율, 사용자 에이전트 등).
+  pdf-signature-checker:
+    title: PDF 서명 검사기
+    description: PDF 파일의 서명을 확인합니다.서명된 PDF 파일에는 파일 서명 이후 파일 내용이 변경되었는지 여부를 확인하는 데 사용할 수 있는 하나 이상의 서명이 포함되어 있습니다.
+  json-minify:
+    title: JSON 축소
+    description: 불필요한 공백을 제거하여 JSON을 축소하고 압축하세요.
+  ulid-generator:
+    title: ULID 생성기
+    description: 임의의 ULID(Universally Unique Lexicographically Sortable Identifier)를 생성합니다.
+  string-obfuscator:
+    title: 문자열 난독처리기
+    description: '내용을 공개하지 않고도 문자열(예: 비밀, IBAN 또는 토큰)을 난독화하여 공유 및 식별이 가능하도록 만듭니다.'
+  base-converter:
+    title: 정수 기본 변환기
+    description: 다양한 진수(10진수, 16진수, 2진수, 8진수, base64 등) 사이의 숫자 변환
+  yaml-to-json-converter:
+    title: YAML-JSON 변환기
+    description: 이 온라인 라이브 변환기를 사용하여 YAML을 JSON으로 간단히 변환하세요.
+  uuid-generator:
+    title: UUID 생성기
+    description: UUID(Universally Unique Identifier)는 컴퓨터 시스템에서 정보를 식별하는 데 사용되는 128비트 숫자입니다.가능한 UUID의 수는 16^32, 즉 2^128 또는 약 3.4x10^38입니다(많습니다!).
+  ipv4-address-converter:
+    title: IPv4 주소 변환기
+    description: IP 주소를 10진수, 2진수, 16진수 또는 IPv6 표현으로 변환합니다.
+  text-statistics:
+    title: 텍스트 통계
+    description: 텍스트, 문자 수, 단어 수, 바이트 크기 등에 대한 정보를 가져옵니다.
+  text-to-nato-alphabet:
+    title: NATO 알파벳에 대한 텍스트
+    description: 구두 전송을 위해 텍스트를 NATO 음성 알파벳으로 변환합니다.
+  basic-auth-generator:
+    title: 기본 인증 생성기
+    description: 사용자 이름과 비밀번호로 base64 기본 인증 헤더를 생성합니다.
+  text-to-unicode:
+    title: 텍스트를 유니코드로
+    description: 텍스트를 유니코드로 또는 그 반대로 구문 분석하고 변환합니다.
+  ipv4-range-expander:
+    title: IPv4 범위 확장기
+    description: 시작 및 끝 IPv4 주소가 주어지면 이 도구는 CIDR 표기법과 함께 유효한 IPv4 서브넷을 계산합니다.
+  text-diff:
+    title: 텍스트 차이
+    description: 두 텍스트를 비교하고 차이점을 확인하세요.
+  otp-generator:
+    title: OTP 코드 생성기
+    description: 다단계 인증을 위한 시간 기반 OTP(일회성 비밀번호)를 생성하고 검증합니다.
+  url-encoder:
+    title: URL 형식 문자열 인코딩/디코딩
+    description: 텍스트를 URL 인코딩 형식("퍼센트 인코딩"이라고도 함)으로 인코딩하거나 이 형식에서 디코딩합니다.
+  text-to-binary:
+    title: 텍스트를 ASCII 바이너리로
+    description: 텍스트를 ASCII 이진 표현으로 변환하거나 그 반대로 변환합니다.

@@ -1,0 +1,424 @@
+home:
+  categories:
+    newestTools: "أحدث الأدوات"
+    favoriteTools: "أدواتك المفضلة"
+    allTools: "كل الأدوات"
+    favoritesDndToolTip: "اسحب وأفلت لإعادة ترتيب المفضلة"
+  subtitle: "أدوات مفيدة للمطورين"
+  toggleMenu: "تبديل عرض القائمة"
+  home: "الرئيسية"
+  uiLib: "مكتبة الواجهة (UI Lib)"
+  support: "ادعم تطوير IT-Tools"
+  buyMeACoffee: "اشترِ لي قهوة"
+  follow:
+    title: "هل أعجبك IT-Tools؟"
+    p1: "امنحنا نجمة على"
+    githubRepository: "مستودع IT-Tools على GitHub"
+    p2: "أو تابعنا على"
+    twitterXAccount: "حساب IT-Tools على X"
+    thankYou: "شكرًا لك!"
+  nav:
+    github: "مستودع GitHub"
+    githubRepository: "مستودع IT-Tools على GitHub"
+    twitterX: "حساب X"
+    twitterXAccount: "حساب IT-Tools على X"
+    about: "عن IT-Tools"
+    aboutLabel: "عن الموقع"
+    darkMode: "الوضع الداكن"
+    lightMode: "الوضع الفاتح"
+    mode: "تبديل الوضع الداكن/الفاتح"
+popup:
+  support: "الدعم"
+  donateTitle: "الدعم عبر باينانس"
+  donateId: "نسخ معرف باينانس"
+  copied: "تم النسخ!"
+thankYou: "شكراً لدعمك ❤️"
+about:
+  content: >
+    # عن IT-Tools
+
+    هذا الموقع الرائع، الذي صُمِّم بحب ❤ من قبل
+    [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about)،
+    يجمع مجموعة من الأدوات المفيدة للمطورين وللعاملين في مجال تقنية المعلومات.
+    إذا وجدت هذه الأدوات مفيدة، فلا تتردد في مشاركة الموقع مع من تظن أنه سيستفيد منه،
+    ولا تنسَ حفظه في شريط المفضّلة لديك!
+
+    IT Tools مشروع مفتوح المصدر (تحت رخصة GPL-3.0) ومجاني، وسيظل كذلك دائمًا،
+    لكنه يكلّفني مالًا للاستضافة وتجديد اسم النطاق. إذا أردت دعم عملي وتشجيعي
+    على إضافة المزيد من الأدوات، فيُرجى التفكير في دعمي عبر
+    [الرعاية](https://www.buymeacoffee.com/cthmsst).
+
+    ## التقنيات المستخدمة
+
+    بُني IT Tools باستخدام Vue.js (الإصدار 3) مع مكتبة المكوّنات Naive UI،
+    ويستضيفه ويقوم بنشره المستمر Vercel. تُستخدم مكتبات مفتوحة المصدر من طرف ثالث
+    في بعض الأدوات، ويمكنك العثور على القائمة الكاملة في ملف
+    [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json)
+    في المستودع.
+
+    ## هل وجدت خطأ؟ أو أداة مفقودة؟
+
+    إذا كنت بحاجة إلى أداة غير موجودة حاليًا هنا وتظن أنها قد تكون مفيدة،
+    فيسعدنا أن ترسل طلب إضافة أداة جديدة عبر قسم
+    [issues](https://github.com/CorentinTh/it-tools/issues/new/choose)
+    في مستودع GitHub.
+
+    وإذا وجدت خطأ، أو لاحظت أن شيئًا ما لا يعمل كما هو متوقع،
+    فيرجى إرسال تقرير عن الخطأ في قسم
+    [issues](https://github.com/CorentinTh/it-tools/issues/new/choose)
+    في مستودع GitHub.
+
+404:
+  notFound: "404 غير موجود"
+  sorry: "عذرًا، يبدو أن هذه الصفحة غير موجودة"
+  maybe: "ربما توجد مشكلة في التخزين المؤقت، جرّب تحديث الصفحة بقوة."
+  backHome: "العودة إلى الصفحة الرئيسية"
+
+favoriteButton:
+  remove: "إزالة من المفضلة"
+  add: "إضافة إلى المفضلة"
+
+toolCard:
+  new: "جديد"
+
+search:
+  label: "بحث"
+
+tools:
+  categories:
+    favorite-tools: "أدواتك المفضلة"
+    crypto: "التشفير"
+    converter: "المحوّلات"
+    web: "الويب"
+    images and videos: "الصور والفيديو"
+    development: "التطوير"
+    network: "الشبكات"
+    math: "الرياضيات"
+    measurement: "القياس"
+    text: "النصوص"
+    data: "البيانات"
+
+  password-strength-analyser:
+    title: "محلّل قوة كلمة المرور"
+    description: "اكتشف مدى قوة كلمة مرورك باستخدام محلّل قوة كلمات المرور هذا (يعمل على المتصفح فقط) مع تقدير للوقت اللازم لاختراقها."
+
+  chronometer:
+    title: "مؤقّت زمني"
+    description: "راقب مدة أي مهمة؛ مؤقّت بسيط بخصائص أساسية."
+
+  token-generator:
+    title: "مولّد الرموز"
+    description: "أنشئ سلسلة عشوائية من الأحرف التي تريدها، بأحرف كبيرة أو صغيرة، أرقام و/أو رموز."
+    uppercase: "أحرف كبيرة (ABC...)"
+    lowercase: "أحرف صغيرة (abc...)"
+    numbers: "أرقام (123...)"
+    symbols: "رموز (!-;...)"
+    length: "الطول"
+    tokenPlaceholder: "الرمز..."
+    copied: "تم نسخ الرمز إلى الحافظة"
+    button:
+      copy: "نسخ"
+      refresh: "تجديد"
+
+  percentage-calculator:
+    title: "حاسبة النِّسب المئوية"
+    description: "احسب النسبة المئوية بسهولة من قيمة إلى أخرى، أو من نسبة مئوية إلى قيمة."
+
+  svg-placeholder-generator:
+    title: "مولّد صور SVG بديلة"
+    description: "ولّد صور SVG لاستخدامها كعنصر بديل (placeholder) في تطبيقاتك."
+
+  json-to-csv:
+    title: "JSON إلى CSV"
+    description: "حوّل JSON إلى CSV مع كشف تلقائي للرؤوس."
+
+  camera-recorder:
+    title: "مسجّل الكاميرا"
+    description: "التقط صورة أو سجّل فيديو من كاميرا الويب أو الكاميرا الخاصة بك."
+
+  keycode-info:
+    title: "معلومات Keycode"
+    description: "اكتشف قيمة keycode في JavaScript، والكود، والموقع، والمعدِّلات لأي مفتاح تضغطه."
+
+  emoji-picker:
+    title: "منتقي الرموز التعبيرية"
+    description: "انسخ والصق الإيموجي بسهولة واحصل على قيمة اليونيكود ونقاط الكود لكل رمز."
+
+  color-converter:
+    title: "محوّل الألوان"
+    description: "حوّل الألوان بين التنسيقات المختلفة (hex، rgb، hsl واسم اللون في CSS)."
+  image-converter:
+    title: "محوّل تنسيق الصور"
+    description: "حوّل الصور بين PNG و JPEG و WebP مباشرة في المتصفح."
+
+  bcrypt:
+    title: "Bcrypt"
+    description: "تجزئة ومقارنة النصوص باستخدام Bcrypt، وهو خوارزمية تجزئة كلمات المرور المبنية على خوارزمية Blowfish."
+
+  crontab-generator:
+    title: "مولّد Crontab"
+    description: "تحقّق من صحة تعابير cron وأنشئها، مع وصف نصي قابل للقراءة لجدول التنفيذ."
+
+  http-status-codes:
+    title: "أكواد حالة HTTP"
+    description: "قائمة بجميع أكواد حالة HTTP، مع أسمائها ومعانيها."
+
+  sql-prettify:
+    title: "تنسيق SQL"
+    description: "نسّق ورتّب استعلامات SQL الخاصة بك عبر الإنترنت (يدعم عدة لهجات SQL)."
+
+  benchmark-builder:
+    title: "منشئ اختبارات الأداء"
+    description: "قارن بسهولة زمن تنفيذ المهام بواسطة أداة بسيطة لاختبار الأداء."
+
+  git-memo:
+    title: "ورقة غش Git"
+    description: "Git هو نظام إدارة نسخ موزّع؛ هذه الورقة تمنحك وصولًا سريعًا لأكثر أوامر Git شيوعًا."
+
+  slugify-string:
+    title: "تحويل النص إلى Slug"
+    description: "اجعل سلسلة نصية صالحة للاستخدام في الروابط، أسماء الملفات، والمعرّفات."
+
+  encryption:
+    title: "تشفير/فكّ تشفير النص"
+    description: "شفّر النص الصريح وفكّ تشفير النص المشفّر باستخدام خوارزميات تشفير مثل AES، TripleDES، Rabbit أو RC4."
+
+  random-port-generator:
+    title: "مولّد منافذ عشوائية"
+    description: "ولّد أرقام منافذ عشوائية خارج نطاق المنافذ المعروفة (0–1023)."
+
+  yaml-prettify:
+    title: "تنسيق YAML"
+    description: "نسّق سلسلة YAML لجعلها أكثر وضوحًا وسهولة للقراءة."
+
+  eta-calculator:
+    title: "حاسبة وقت الوصول التقريبي (ETA)"
+    description: "احسب وقت الانتهاء التقريبي لمهمة، مثل وقت انتهاء تحميل ملف أو مدة تنفيذ عملية ما."
+
+  roman-numeral-converter:
+    title: "محول الأرقام الرومانية"
+    description: "حوّل الأرقام الرومانية إلى أعداد عادية والعكس."
+
+  hmac-generator:
+    title: "مولّد HMAC"
+    description: "احسب رمز التحقق من سلامة الرسائل (HMAC) باستخدام مفتاح سرّي وخوارزمية التجزئة المفضّلة لديك."
+
+  bip39-generator:
+    title: "مولّد عبارات BIP39"
+    description: "ولّد عبارة BIP39 من عبارة أولية (mnemonic) موجودة أو عشوائية، أو استرجع العبارة من الجملة السرّية."
+
+  base64-file-converter:
+    title: "محوّل ملفات Base64"
+    description: "حوّل سلسلة نصية أو ملفًا أو صورة إلى تمثيل Base64 الخاص بها."
+
+  list-converter:
+    title: "محوّل القوائم"
+    description: "يعالج بيانات قائمة/أعمدة ويطبّق عليها تغييرات مختلفة (تبديل الصفوف والأعمدة، إضافة بادئة أو لاحقة، عكس الترتيب، الفرز، تحويل الأحرف إلى صغيرة، اقتطاع القيم) لكل سطر."
+
+  base64-string-converter:
+    title: "محوّل سلاسل Base64"
+    description: "شفّر وفكّ تشفير السلاسل النصية إلى/من تمثيل Base64 ببساطة."
+
+  toml-to-yaml:
+    title: "TOML إلى YAML"
+    description: "حلّل وحوّل TOML إلى YAML."
+
+  math-evaluator:
+    title: "مقيّم المعادلات الرياضية"
+    description: "آلة حاسبة لتقييم التعابير الرياضية؛ يمكنك استخدام دوال مثل sqrt، cos، sin، abs وغيرها."
+
+  json-to-yaml-converter:
+    title: "محوّل JSON إلى YAML"
+    description: "حوّل JSON إلى YAML مباشرة باستخدام هذا المحوّل المباشر عبر الإنترنت."
+
+  url-parser:
+    title: "مُحلِّل عنوان URL"
+    description: "حلّل عنوان URL إلى أجزائه المختلفة (البروتوكول، الأصل، المعاملات، المنفذ، اسم المستخدم/كلمة المرور، ...)."
+
+  iban-validator-and-parser:
+    title: "مدقّق ومحلّل IBAN"
+    description: "تحقّق من صحة أرقام IBAN وحلّلها؛ اعرف ما إذا كان IBAN صالحًا واحصل على البلد، ورقم BBAN، وهل هو QR-IBAN والصيغة الودية للقراءة."
+
+  user-agent-parser:
+    title: "مُحلِّل User-Agent"
+    description: "اكتشف وحلّل المتصفح، المحرّك، نظام التشغيل، المعالج، ونوع/طراز الجهاز من سلسلة User-Agent."
+
+  numeronym-generator:
+    title: "مولّد Numeronym"
+    description: "الـ Numeronym كلمة يُستعاض فيها برقم عن عدد من الأحرف، مثل: i18n بدل internationalization حيث يمثّل 18 عدد الأحرف بين أول وآخر حرف."
+
+  case-converter:
+    title: "محوّل حالة الأحرف"
+    description: "حوّل حالة الأحرف في النص واختر بين أنماط متعدّدة للتنسيق."
+
+  html-entities:
+    title: "هروب كيانات HTML"
+    description: 'حوّل/استرجع كيانات HTML (استبدل الرموز مثل < و> و& و" و'' بنسختها الخاصة بـ HTML أو العكس).'
+
+  json-prettify:
+    title: "تنسيق JSON"
+    description: "نسّق سلسلة JSON لجعلها أوضح وأسهل للقراءة."
+
+  docker-run-to-docker-compose-converter:
+    title: "محوّل docker run إلى docker-compose"
+    description: "حوّل أوامر \"docker run\" إلى ملفات docker-compose بسهولة!"
+
+  mac-address-lookup:
+    title: "البحث عن عنوان MAC"
+    description: "اعرف الشركة المصنِّعة أو المورّد للجهاز من خلال عنوان MAC الخاص به."
+
+  mime-types:
+    title: "أنواع MIME"
+    description: "حوّل بين أنواع MIME وامتدادات الملفات والعكس."
+
+  toml-to-json:
+    title: "TOML إلى JSON"
+    description: "حلّل وحوّل TOML إلى JSON."
+
+  lorem-ipsum-generator:
+    title: "مولّد Lorem Ipsum"
+    description: "Lorem ipsum نص وهمي يُستخدم عادة لعرض الشكل البصري للنص أو الخط دون الاعتماد على محتوى حقيقي."
+
+  qrcode-generator:
+    title: "مولّد رموز QR"
+    description: "ولّد وحمّل رمز QR لعنوان URL (أو نص عادي)، مع إمكانية تخصيص ألوان الخلفية والمقدمة."
+
+  wifi-qrcode-generator:
+    title: "مولّد رموز QR لشبكات WiFi"
+    description: "ولّد وحمّل رموز QR للاتصال السريع بشبكات الواي فاي."
+
+  xml-formatter:
+    title: "مُنسّق XML"
+    description: "نسّق سلسلة XML لتصبح أوضح وأسهل للقراءة."
+
+  temperature-converter:
+    title: "محوّل درجات الحرارة"
+    description: "حوّل درجات الحرارة بين كلفن، سيلسيوس، فهرنهايت، رانكين، دليسله، نيوتن، ريومور، ورومر."
+
+  chmod-calculator:
+    title: "حاسبة chmod"
+    description: "احسب صلاحيات chmod وأوامرها عبر هذه الأداة."
+
+  rsa-key-pair-generator:
+    title: "مولّد زوج مفاتيح RSA"
+    description: "ولّد زوج مفاتيح RSA (خاصة وعامة) بصيغة PEM عشوائيًا."
+
+  html-wysiwyg-editor:
+    title: "محرّر HTML مرئي (WYSIWYG)"
+    description: "محرّر HTML مرئي غني بالخصائص، يولّد كود HTML للمحتوى مباشرة."
+
+  yaml-to-toml:
+    title: "YAML إلى TOML"
+    description: "حلّل وحوّل YAML إلى TOML."
+
+  mac-address-generator:
+    title: "مولّد عناوين MAC"
+    description: "أدخل العدد والبداية (prefix)، وسيتم توليد عناوين MAC بالصيغة التي تختارها (أحرف كبيرة أو صغيرة)."
+
+  json-diff:
+    title: "مقارنة JSON"
+    description: "قارن بين كائنين من نوع JSON واحصل على الفروقات بينهما."
+
+  jwt-parser:
+    title: "مُحلِّل JWT"
+    description: "حلّل وفكّ ترميز JSON Web Token (JWT) واعرض محتواه."
+
+  date-converter:
+    title: "محوّل التاريخ والوقت"
+    description: "حوّل التاريخ والوقت بين تنسيقات مختلفة."
+
+  phone-parser-and-formatter:
+    title: "مُحلِّل ومُنسّق أرقام الهاتف"
+    description: "حلّل، تحقّق، ونسّق أرقام الهاتف؛ واحصل على معلومات مثل كود الدولة ونوع الرقم وغير ذلك."
+
+  ipv4-subnet-calculator:
+    title: "حاسبة الشبكات الفرعية IPv4"
+    description: "حلّل كتل IPv4 بصيغة CIDR واحصل على كل المعلومات التي تحتاجها عن الشبكة الفرعية."
+
+  og-meta-generator:
+    title: "مولّد وسوم Open Graph"
+    description: "ولّد وسوم HTML الخاصة بـ Open Graph ووسائل التواصل الاجتماعي لموقعك."
+
+  ipv6-ula-generator:
+    title: "مولّد عناوين IPv6 ULA"
+    description: "ولّد عناوين IP محلية غير قابلة للتوجيه على الإنترنت لشبكتك وفقًا لمعيار RFC4193."
+
+  hash-text:
+    title: "تجزئة النص"
+    description: "جزّئ نصًا باستخدام دوال التجزئة التي تحتاجها: MD5، SHA1، SHA256، SHA224، SHA512، SHA384، SHA3 أو RIPEMD160."
+
+  json-to-toml:
+    title: "JSON إلى TOML"
+    description: "حلّل وحوّل JSON إلى TOML."
+
+  device-information:
+    title: "معلومات الجهاز"
+    description: "اعرض معلومات عن جهازك الحالي (حجم الشاشة، نسبة البكسل، user agent، وغيرها)."
+
+  pdf-signature-checker:
+    title: "مدقّق تواقيع PDF"
+    description: "تحقّق من تواقيع ملف PDF؛ الملف الموقَّع يحتوي على توقيع أو أكثر يمكن استخدامها لمعرفة ما إذا جرى تعديل المحتوى بعد التوقيع."
+
+  json-minify:
+    title: "تصغير JSON"
+    description: "قلّص JSON وأزل الفراغات غير الضرورية لتقليل الحجم."
+
+  ulid-generator:
+    title: "مولّد ULID"
+    description: "ولّد مُعرّفات ULID عشوائية (Universally Unique Lexicographically Sortable Identifier)."
+
+  string-obfuscator:
+    title: "تمويه النصوص"
+    description: "موِّه نصًا (مثل سر، أو IBAN، أو رمز) ليصبح قابلاً للمشاركة والتعرّف عليه دون كشف محتواه."
+
+  base-converter:
+    title: "محوّل الأسس العددية"
+    description: "حوّل عددًا بين قواعد عددية مختلفة (عشري، سداسي عشري، ثنائي، ثماني، Base64، ...)."
+
+  yaml-to-json-converter:
+    title: "محوّل YAML إلى JSON"
+    description: "حوّل YAML إلى JSON بسهولة باستخدام هذا المحوّل المباشر عبر الإنترنت."
+
+  uuid-generator:
+    title: "مولّد UUID"
+    description: "UUID هو معرّف فريد عالميًا بطول 128 بت، يُستخدم للتعرّف على الكيانات في الأنظمة؛ عدد الاحتمالات 16^32 (2^128) وهو رقم ضخم جدًا."
+
+  ipv4-address-converter:
+    title: "محوّل عناوين IPv4"
+    description: "حوّل عنوان IP إلى تمثيل عشري، ثنائي، سداسي عشري، أو حتى تمثيل IPv6 له."
+
+  text-statistics:
+    title: "إحصائيات النص"
+    description: "احصل على معلومات حول النص: عدد الأحرف، عدد الكلمات، حجمه بالبايت، وغير ذلك."
+
+  text-to-nato-alphabet:
+    title: "النص إلى أبجدية الناتو"
+    description: "حوّل النص إلى الأبجدية الصوتية لحلف الناتو للاستخدام في النطق الهجائي."
+
+  basic-auth-generator:
+    title: "مولّد ترويسة Basic Auth"
+    description: "ولّد ترويسة مصادقة من نوع Basic Auth بصيغة Base64 من اسم مستخدم وكلمة مرور."
+
+  text-to-unicode:
+    title: "النص إلى يونيكود"
+    description: "حلّل وحوّل النص إلى يونيكود والعكس."
+
+  ipv4-range-expander:
+    title: "موسّع نطاق IPv4"
+    description: "بناءً على بداية ونهاية لنطاق IPv4، تحسب هذه الأداة شبكة فرعية صحيحة مع صيغة CIDR الخاصة بها."
+
+  text-diff:
+    title: "مقارنة النصوص"
+    description: "قارن بين نصّين وشاهد الفروقات بينهما."
+
+  otp-generator:
+    title: "مولّد رموز OTP"
+    description: "ولّد وتحقّق من كلمات المرور ذات الاستخدام الواحد (OTP) المعتمدة على الوقت للمصادقة متعدّدة العوامل."
+
+  url-encoder:
+    title: "ترميز/فك ترميز عناوين URL"
+    description: "رمّز النص إلى صيغة URL (المعروفة أيضًا بـ percent-encoding) أو فكّ ترميزه منها."
+
+  text-to-binary:
+    title: "النص إلى ثنائي (ASCII)"
+    description: "حوّل النص إلى تمثيله الثنائي (ASCII) والعكس."

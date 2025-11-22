@@ -1,0 +1,427 @@
+home:
+  categories:
+    newestTools: "最新のツール"
+    favoriteTools: "お気に入りのツール"
+    allTools: "すべてのツール"
+    favoritesDndToolTip: "ドラッグ＆ドロップでお気に入りを並べ替え"
+  subtitle: "開発者のための便利なツール"
+  toggleMenu: "メニューを切り替え"
+  home: "ホーム"
+  uiLib: "UI ライブラリ"
+  support: "IT-Tools の開発を支援する"
+  buyMeACoffee: "コーヒーをおごる"
+  follow:
+    title: "IT-Tools が気に入りましたか？"
+    p1: "スターを付けてください："
+    githubRepository: "IT-Tools GitHub リポジトリ"
+    p2: "またはフォローしてください："
+    twitterXAccount: "IT-Tools の X アカウント"
+    thankYou: "ありがとうございます！"
+  nav:
+    github: "GitHub リポジトリ"
+    githubRepository: "IT-Tools GitHub リポジトリ"
+    twitterX: "X アカウント"
+    twitterXAccount: "IT-Tools X アカウント"
+    about: "IT-Tools について"
+    aboutLabel: "概要"
+    darkMode: "ダークモード"
+    lightMode: "ライトモード"
+    mode: "ライト/ダークモード切替"
+
+popup:
+  support: "サポート"
+  donateTitle: "Binance でサポート"
+  donateId: "Binance ID をコピー"
+  copied: "コピーしました！"
+thankYou: "ご支援ありがとうございます ❤️"
+
+about:
+  content: >
+    # IT-Tools について
+
+    この素晴らしいウェブサイトは、❤ を込めて
+    [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about)
+    によって作られ、開発者や IT 業界で働く人々のための便利なツールをまとめています。
+    役に立つと思ったら、ぜひ他の人にも共有し、ブックマークしておいてください！
+
+    IT-Tools はオープンソース（GPL-3.0 ライセンス）であり、無料で利用できます。
+    ただし、ホスティングやドメイン更新には費用がかかります。
+    開発を支援したい場合は、
+    [スポンサード](https://www.buymeacoffee.com/cthmsst)
+    をご検討ください。
+
+    ## 使用技術
+
+    IT-Tools は Vue.js（Vue 3）と Naive UI コンポーネントライブラリで構築されています。
+    ホスティングおよび継続的デプロイには Vercel が使用されています。
+    一部のツールではサードパーティのオープンソースライブラリが使用されています。
+    完全なリストはリポジトリの
+    [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json)
+    に記載されています。
+
+    ## バグを発見？ツールが不足？
+
+    必要なツールが見当たらず、追加が有用だと思われる場合は、
+    GitHub リポジトリの
+    [issues](https://github.com/CorentinTh/it-tools/issues/new/choose)
+    で機能リクエストを提出できます。
+
+    バグや不具合を発見した場合も、同じく
+    [issues セクション](https://github.com/CorentinTh/it-tools/issues/new/choose)
+    に報告してください。
+
+404:
+  notFound: "404 見つかりません"
+  sorry: "申し訳ありません、このページは存在しないようです"
+  maybe: "キャッシュの問題かもしれません。強制更新を試してください"
+  backHome: "ホームに戻る"
+
+favoriteButton:
+  remove: "お気に入りから削除"
+  add: "お気に入りに追加"
+
+toolCard:
+  new: "新規"
+
+search:
+  label: "検索"
+
+tools:
+  categories:
+    favorite-tools: "お気に入りのツール"
+    crypto: "暗号"
+    converter: "コンバーター"
+    web: "Web"
+    images and videos: "画像 & 動画"
+    development: "開発"
+    network: "ネットワーク"
+    math: "数学"
+    measurement: "計測"
+    text: "テキスト"
+    data: "データ"
+
+  password-strength-analyser:
+    title: "パスワード強度分析"
+    description: "クライアントサイドで動作するパスワード強度分析とクラッキング時間の推定。"
+
+  chronometer:
+    title: "ストップウォッチ"
+    description: "時間を計測するシンプルなクロノメーター。"
+
+  token-generator:
+    title: "トークン生成"
+    description: "大文字・小文字・数字・記号を使ってランダム文字列を生成。"
+
+    uppercase: "大文字 (ABC...)"
+    lowercase: "小文字 (abc...)"
+    numbers: "数字 (123...)"
+    symbols: "記号 (!-;...)"
+    length: "長さ"
+    tokenPlaceholder: "トークン..."
+    copied: "トークンをコピーしました"
+    button:
+      copy: "コピー"
+      refresh: "再生成"
+
+  percentage-calculator:
+    title: "パーセンテージ計算機"
+    description: "値とパーセントを簡単に相互変換。"
+
+  svg-placeholder-generator:
+    title: "SVG プレースホルダー生成"
+    description: "アプリ用プレースホルダー画像を SVG で生成。"
+
+  json-to-csv:
+    title: "JSON → CSV"
+    description: "ヘッダー自動検出付きで JSON を CSV に変換。"
+
+  camera-recorder:
+    title: "カメラ録画"
+    description: "Web カメラで写真撮影や動画録画。"
+
+  keycode-info:
+    title: "キーコード情報"
+    description: "押下したキーの keycode, code, location, 修飾キーを取得。"
+
+  emoji-picker:
+    title: "絵文字ピッカー"
+    description: "簡単に絵文字をコピー。Unicode やコードポイントも表示。"
+
+  color-converter:
+    title: "カラー変換"
+    description: "色を hex, rgb, hsl, CSS 名へ相互変換。"
+  image-converter:
+    title: "画像フォーマット変換"
+    description: "ブラウザ上で PNG・JPEG・WebP 間を変換します。"
+
+  bcrypt:
+    title: "Bcrypt"
+    description: "bcrypt を使って文字列をハッシュ化・比較。"
+
+  crontab-generator:
+    title: "Crontab 生成"
+    description: "crontab を検証し、人間に読みやすい説明も生成。"
+
+  http-status-codes:
+    title: "HTTP ステータスコード"
+    description: "すべての HTTP ステータスコード一覧と説明。"
+
+  sql-prettify:
+    title: "SQL 整形"
+    description: "SQL クエリをフォーマット。多数の SQL 方言に対応。"
+
+  benchmark-builder:
+    title: "ベンチマーク作成"
+    description: "タスクの実行時間を簡単に比較。"
+
+  git-memo:
+    title: "Git チートシート"
+    description: "よく使う Git コマンドにすぐアクセス。"
+
+  slugify-string:
+    title: "スラグ変換"
+    description: "文字列を URL・ファイル名・ID として安全な形式に変換。"
+
+  encryption:
+    title: "テキスト暗号化/復号"
+    description: "AES、TripleDES、Rabbit、RC4 などで暗号化/復号。"
+
+  random-port-generator:
+    title: "ランダムポート生成"
+    description: "0〜1023 以外のランダムポートを生成。"
+
+  yaml-prettify:
+    title: "YAML 整形"
+    description: "YAML を読みやすい形式に整形。"
+
+  eta-calculator:
+    title: "ETA 計算機"
+    description: "ダウンロードなど作業完了の予測時間を計算。"
+
+  roman-numeral-converter:
+    title: "ローマ数字変換"
+    description: "ローマ数字とアラビア数字を相互変換。"
+
+  hmac-generator:
+    title: "HMAC 生成"
+    description: "秘密鍵を使った HMAC を計算。"
+
+  bip39-generator:
+    title: "BIP39 フレーズ生成"
+    description: "ランダムまたは既存のニーモニックから BIP39 パスフレーズ生成。"
+
+  base64-file-converter:
+    title: "Base64 ファイル変換"
+    description: "文字列・ファイル・画像を Base64 に変換。"
+
+  list-converter:
+    title: "リスト変換ツール"
+    description: "列データを加工（並べ替え、反転、整形、プレフィックス/サフィックス追加など）。"
+
+  base64-string-converter:
+    title: "Base64 文字列変換"
+    description: "文字列を Base64 へエンコード/デコード。"
+
+  toml-to-yaml:
+    title: "TOML → YAML"
+    description: "TOML を YAML に変換。"
+
+  math-evaluator:
+    title: "数式評価"
+    description: "sqrt, cos, sin などの関数を使用して数学式を計算。"
+
+  json-to-yaml-converter:
+    title: "JSON → YAML"
+    description: "リアルタイムで JSON を YAML に変換。"
+
+  url-parser:
+    title: "URL パーサー"
+    description: "URL を構成要素に分解（プロトコル、パラメータ、ポートなど）。"
+
+  iban-validator-and-parser:
+    title: "IBAN 検証・解析"
+    description: "IBAN を検証し、国、BBAN、QR-IBAN などを判定。"
+
+  user-agent-parser:
+    title: "User-Agent パーサー"
+    description: "ブラウザ、エンジン、OS、CPU、デバイス情報を解析。"
+
+  numeronym-generator:
+    title: "ヌメロニム生成"
+    description: "i18n, l10n のような数値略語を生成。"
+
+  case-converter:
+    title: "テキストの大文字小文字変換"
+    description: "テキストのケースを複数形式に変換。"
+
+  html-entities:
+    title: "HTML エンティティ変換"
+    description: "HTML エンティティをエスケープ/アンエスケープ。"
+
+  json-prettify:
+    title: "JSON 整形"
+    description: "JSON を読みやすく整形。"
+
+  docker-run-to-docker-compose-converter:
+    title: "docker run → docker-compose"
+    description: "docker run コマンドを docker-compose ファイルに変換。"
+
+  mac-address-lookup:
+    title: "MAC アドレス検索"
+    description: "MAC アドレスからメーカーを特定。"
+
+  mime-types:
+    title: "MIME タイプ"
+    description: "MIME タイプと拡張子を相互変換。"
+
+  toml-to-json:
+    title: "TOML → JSON"
+    description: "TOML を JSON に変換。"
+
+  lorem-ipsum-generator:
+    title: "Lorem Ipsum 生成"
+    description: "プレースホルダーテキストを生成。"
+
+  qrcode-generator:
+    title: "QR コード生成"
+    description: "URL またはテキストの QR コードを生成しダウンロード。"
+
+  wifi-qrcode-generator:
+    title: "WiFi QR コード生成"
+    description: "WiFi 接続用 QR コードを生成。"
+
+  xml-formatter:
+    title: "XML 整形"
+    description: "XML を読みやすく整形。"
+
+  temperature-converter:
+    title: "温度変換"
+    description: "ケルビン・摂氏・華氏など温度を相互変換。"
+
+  chmod-calculator:
+    title: "chmod 計算機"
+    description: "chmod 権限とコマンドを計算。"
+
+  rsa-key-pair-generator:
+    title: "RSA 鍵生成"
+    description: "新規 RSA 鍵ペアを生成。"
+
+  html-wysiwyg-editor:
+    title: "HTML WYSIWYG エディタ"
+    description: "即時 HTML コード生成が可能なリッチエディタ。"
+
+  yaml-to-toml:
+    title: "YAML → TOML"
+    description: "YAML を TOML に変換。"
+
+  mac-address-generator:
+    title: "MAC アドレス生成"
+    description: "数量とプレフィックスを指定して MAC を生成。"
+
+  json-diff:
+    title: "JSON 差分"
+    description: "2 つの JSON を比較して差分表示。"
+
+  jwt-parser:
+    title: "JWT パーサー"
+    description: "JWT トークンを解析・デコード。"
+
+  date-converter:
+    title: "日時変換"
+    description: "日時を様々なフォーマットに変換。"
+
+  phone-parser-and-formatter:
+    title: "電話番号解析"
+    description: "電話番号を解析・検証しフォーマット。"
+
+  ipv4-subnet-calculator:
+    title: "IPv4 サブネット計算"
+    description: "CIDR ブロックの詳細を取得。"
+
+  og-meta-generator:
+    title: "OG メタタグ生成"
+    description: "SNS 向けの OpenGraph メタタグを生成。"
+
+  ipv6-ula-generator:
+    title: "IPv6 ULA 生成"
+    description: "RFC4193 に基づくローカル IPv6 を生成。"
+
+  hash-text:
+    title: "ハッシュ生成"
+    description: "MD5, SHA, RIPEMD などで文字列をハッシュ化。"
+
+  json-to-toml:
+    title: "JSON → TOML"
+    description: "JSON を TOML に変換。"
+
+  device-information:
+    title: "デバイス情報"
+    description: "画面サイズ、ピクセル比、ユーザーエージェントなどを取得。"
+
+  pdf-signature-checker:
+    title: "PDF 署名チェック"
+    description: "PDF の署名を検証し改ざんの有無を確認。"
+
+  json-minify:
+    title: "JSON 圧縮"
+    description: "不要な空白を削除して JSON を縮小。"
+
+  ulid-generator:
+    title: "ULID 生成"
+    description: "ソート可能で一意な ULID を生成。"
+
+  string-obfuscator:
+    title: "文字列難読化"
+    description: "秘密や IBAN などを難読化して安全に共有。"
+
+  base-converter:
+    title: "基数変換"
+    description: "10進、16進、2進、8進、Base64 などを相互変換。"
+
+  yaml-to-json-converter:
+    title: "YAML → JSON"
+    description: "YAML を JSON に即時変換。"
+
+  uuid-generator:
+    title: "UUID 生成"
+    description: "128 ビットの一意な UUID を生成。"
+
+  ipv4-address-converter:
+    title: "IPv4 アドレス変換"
+    description: "IPv4 を 10進、2進、16進、または IPv6 に変換。"
+
+  text-statistics:
+    title: "テキスト統計"
+    description: "文字数、単語数、バイトサイズなどを取得。"
+
+  text-to-nato-alphabet:
+    title: "NATO フォネティック変換"
+    description: "テキストを NATO フォネティックアルファベットに変換。"
+
+  basic-auth-generator:
+    title: "Basic Auth 生成"
+    description: "ユーザー名とパスワードから Base64 の Basic 認証ヘッダを生成。"
+
+  text-to-unicode:
+    title: "テキスト ↔ Unicode"
+    description: "テキストを Unicode に、またはその逆に変換。"
+
+  ipv4-range-expander:
+    title: "IPv4 レンジ展開"
+    description: "開始と終了 IP から有効なサブネットを計算。"
+
+  text-diff:
+    title: "テキスト差分"
+    description: "2つのテキストを比較して差異を表示。"
+
+  otp-generator:
+    title: "OTP 生成"
+    description: "時間ベースの OTP を生成・検証。"
+
+  url-encoder:
+    title: "URL エンコード/デコード"
+    description: "URL エンコード（パーセントエンコード）を実行。"
+
+  text-to-binary:
+    title: "テキスト ↔ ASCII バイナリ"
+    description: "テキストを ASCII バイナリに変換、またはその逆。"

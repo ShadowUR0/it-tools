@@ -1,0 +1,323 @@
+home:
+  categories:
+    newestTools: Alat terbaru
+    favoriteTools: Alat favorit Anda
+    allTools: Semua alat
+    favoritesDndToolTip: Seret dan lepas untuk menyusun ulang favorit
+  subtitle: Alat praktis untuk pengembang
+  toggleMenu: Alihkan menu
+  home: Rumah
+  uiLib: Perpustakaan UI
+  support: Mendukung pengembangan IT-Tools
+  buyMeACoffee: Belikan aku kopi
+  follow:
+    title: Anda suka alatnya?
+    p1: Beri kami bintang
+    githubRepository: Repositori GitHub Alat-IT
+    p2: atau ikuti kami
+    twitterXAccount: Akun IT-Alat X
+    thankYou: Terima kasih!
+  nav:
+    github: Repositori GitHub
+    githubRepository: Repositori GitHub Alat-IT
+    twitterX: akun X
+    twitterXAccount: Akun Alat IT X
+    about: Tentang Alat IT
+    aboutLabel: Tentang
+    darkMode: Mode gelap
+    lightMode: Modus ringan
+    mode: Alihkan mode gelap/terang
+popup:
+  support: Mendukung
+  donateTitle: Dukungan melalui Binance
+  donateId: Salin ID Binance
+  copied: Disalin!
+  thankYou: Terima kasih atas dukungan Anda ❤️
+about:
+  content: '# Tentang Alat IT
+
+    Situs web luar biasa ini, dibuat dengan ❤ oleh [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about) , mengumpulkan alat-alat yang berguna untuk pengembang dan orang-orang yang bekerja di bidang TI.Jika menurut Anda bermanfaat, silakan bagikan kepada orang-orang yang menurut Anda bermanfaat juga dan jangan lupa untuk mem-bookmark-nya di bilah pintasan Anda!
+
+    IT Tools bersifat open-source (di bawah lisensi GPL-3.0) dan gratis, dan akan selalu demikian, namun saya memerlukan biaya untuk menghosting dan memperbarui nama domain.Jika Anda ingin mendukung pekerjaan saya, dan mendorong saya untuk menambahkan lebih banyak alat, mohon pertimbangkan untuk mendukung dengan [mensponsori saya](https://www.buymeacoffee.com/cthmsst).
+
+    ## Teknologi
+
+    Alat TI dibuat di Vue.js (Vue 3) dengan pustaka komponen Naive UI dan dihosting serta terus diterapkan oleh Vercel.Pustaka sumber terbuka pihak ketiga digunakan di beberapa alat, Anda dapat menemukan daftar lengkapnya di file [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json) di repositori.
+
+    ## Menemukan bug?Ada alat yang hilang?
+
+    Jika Anda memerlukan alat yang saat ini tidak ada di sini, dan menurut Anda dapat berguna, silakan kirimkan permintaan fitur di [bagian masalah](https://github.com/CorentinTh/it-tools/issues/new/choose) di repositori GitHub.
+
+    Dan jika Anda menemukan bug, atau ada sesuatu yang tidak berfungsi seperti yang diharapkan, harap ajukan laporan bug di [bagian masalah](https://github.com/CorentinTh/it-tools/issues/new/choose) di repositori GitHub.'
+404:
+  notFound: 404 Tidak Ditemukan
+  sorry: Maaf, halaman ini sepertinya tidak ada
+  maybe: Mungkin cache melakukan hal-hal rumit, coba segarkan paksa?
+  backHome: Kembali ke rumah
+favoriteButton:
+  remove: Hapus dari favorit
+  add: Tambahkan ke favorit
+toolCard:
+  new: Baru
+search:
+  label: Mencari
+tools:
+  categories:
+    favorite-tools: Alat favorit Anda
+    crypto: kripto
+    converter: Konverter
+    web: jaring
+    images and videos: Gambar & Video
+    development: Perkembangan
+    network: Jaringan
+    math: Matematika
+    measurement: Pengukuran
+    text: Teks
+    data: Data
+  password-strength-analyser:
+    title: Penganalisis kekuatan kata sandi
+    description: Temukan kekuatan kata sandi Anda dengan penganalisis kekuatan kata sandi khusus sisi klien dan alat estimasi waktu retak.
+  chronometer:
+    title: Pencatat waktu
+    description: Pantau durasi suatu hal.Pada dasarnya kronometer dengan fitur kronometer sederhana.
+  token-generator:
+    title: Pembuat token
+    description: Hasilkan string acak dengan karakter yang Anda inginkan, huruf besar atau kecil, angka dan/atau simbol.
+    uppercase: Huruf besar (ABC...)
+    lowercase: Huruf kecil (abc...)
+    numbers: Angka (123...)
+    symbols: Simbol (!-;...)
+    length: Panjang
+    tokenPlaceholder: Tandanya...
+    copied: Token disalin ke clipboard
+    button:
+      copy: Menyalin
+      refresh: Menyegarkan
+  percentage-calculator:
+    title: Kalkulator persentase
+    description: Menghitung persentase dengan mudah dari suatu nilai ke nilai lain, atau dari persentase ke suatu nilai.
+  svg-placeholder-generator:
+    title: Generator pengganti SVG
+    description: Hasilkan gambar svg untuk digunakan sebagai pengganti dalam aplikasi Anda.
+  json-to-csv:
+    title: JSON ke CSV
+    description: Konversikan JSON ke CSV dengan deteksi header otomatis.
+  camera-recorder:
+    title: Perekam kamera
+    description: Ambil gambar atau rekam video dari webcam atau kamera Anda.
+  keycode-info:
+    title: Info kode kunci
+    description: Temukan kode kunci javascript, kode, lokasi, dan pengubah setiap tombol yang ditekan.
+  emoji-picker:
+    title: Pemilih emoji
+    description: Salin dan tempel emoji dengan mudah dan dapatkan nilai unicode dan poin kode dari setiap emoji.
+  color-converter:
+    title: Konverter warna
+    description: Konversi warna antara format yang berbeda (nama hex, rgb, hsl dan css)
+  image-converter:
+    title: Pengonversi format gambar
+    description: Konversi gambar antara PNG, JPEG, dan WebP langsung di browser Anda.
+  bcrypt:
+    title: Bcrypt
+    description: Hash dan bandingkan string teks menggunakan bcrypt.Bcrypt adalah fungsi hashing kata sandi berdasarkan cipher Blowfish.
+  crontab-generator:
+    title: Generator crontab
+    description: Validasi dan buat crontab dan dapatkan deskripsi jadwal cron yang dapat dibaca manusia.
+  http-status-codes:
+    title: Kode status HTTP
+    description: Daftar semua kode status HTTP, namanya, dan artinya.
+  sql-prettify:
+    title: SQL mempercantik dan memformat
+    description: Format dan percantik kueri SQL Anda secara online (mendukung berbagai dialek SQL).
+  benchmark-builder:
+    title: Pembuat tolok ukur
+    description: Bandingkan waktu pelaksanaan tugas dengan mudah menggunakan pembuat benchmark online yang sangat sederhana ini.
+  git-memo:
+    title: Lembar contekan Git
+    description: Git adalah perangkat lunak manajemen versi terdesentralisasi.Dengan cheatsheet ini, Anda akan memiliki akses cepat ke perintah git yang paling umum.
+  slugify-string:
+    title: String slugifikasi
+    description: Jadikan url string, nama file, dan id aman.
+  encryption:
+    title: Enkripsi / dekripsi teks
+    description: Enkripsi teks yang jelas dan dekripsi ciphertext menggunakan algoritma kripto seperti AES, TripleDES, Rabbit atau RC4.
+  random-port-generator:
+    title: Generator port acak
+    description: Hasilkan nomor port acak di luar rentang port yang "dikenal" (0-1023).
+  yaml-prettify:
+    title: Mempercantik dan memformat YAML
+    description: Percantik string YAML Anda ke dalam format yang mudah dibaca manusia.
+  eta-calculator:
+    title: Kalkulator ETA
+    description: Kalkulator ETA (Estimated Time of Arrival) untuk menentukan perkiraan waktu berakhirnya suatu tugas, misalnya, waktu berakhir dan durasi pengunduhan file.
+  roman-numeral-converter:
+    title: Konverter angka romawi
+    description: Ubah angka Romawi menjadi angka dan ubah angka menjadi angka Romawi.
+  hmac-generator:
+    title: Generator Hmac
+    description: Menghitung kode otentikasi pesan berbasis hash (HMAC) menggunakan kunci rahasia dan fungsi hashing favorit Anda.
+  bip39-generator:
+    title: Generator frasa sandi BIP39
+    description: Hasilkan frasa sandi BIP39 dari mnemonik yang ada atau acak, atau dapatkan mnemonik dari frasa sandi.
+  base64-file-converter:
+    title: Konverter file Base64
+    description: Konversikan string, file, atau gambar menjadi representasi base64-nya.
+  list-converter:
+    title: Konverter daftar
+    description: Alat ini dapat memproses data berbasis kolom dan menerapkan berbagai perubahan (mengubah urutan, menambahkan awalan dan akhiran, daftar terbalik, daftar pengurutan, nilai huruf kecil, nilai terpotong) ke setiap baris.
+  base64-string-converter:
+    title: Enkoder/dekoder string Base64
+    description: Cukup enkode dan dekode string ke dalam representasi base64-nya.
+  toml-to-yaml:
+    title: TOML ke YAML
+    description: Parsing dan konversi TOML ke YAML.
+  math-evaluator:
+    title: Penilai matematika
+    description: Kalkulator untuk mengevaluasi ekspresi matematika.Anda dapat menggunakan fungsi seperti sqrt, cos, sin, abs, dll.
+  json-to-yaml-converter:
+    title: Konverter JSON ke YAML
+    description: Cukup konversikan JSON ke YAML dengan pengonversi langsung online ini.
+  url-parser:
+    title: pengurai URL
+    description: Parsing URL menjadi bagian-bagian penyusunnya yang terpisah (protokol, asal, parameter, port, nama pengguna-kata sandi, ...)
+  iban-validator-and-parser:
+    title: Validator dan pengurai IBAN
+    description: Validasi dan parsing nomor IBAN.Periksa apakah IBAN valid dan dapatkan negaranya, BBAN, apakah itu QR-IBAN dan format ramah IBAN.
+  user-agent-parser:
+    title: Pengurai agen pengguna
+    description: Deteksi dan parsing Browser, Mesin, OS, CPU, dan jenis/model Perangkat dari string agen pengguna.
+  numeronym-generator:
+    title: Generator nomor nama
+    description: Numeronim adalah kata yang menggunakan angka untuk membentuk singkatan.Misalnya, "i18n" adalah numeronim dari "internasionalisasi" di mana 18 berarti jumlah huruf antara i pertama dan n terakhir dalam kata tersebut.
+  case-converter:
+    title: Konverter kasus
+    description: Ubah huruf besar/kecil string dan pilih di antara format yang berbeda
+  html-entities:
+    title: Keluar dari entitas HTML
+    description: Escape atau unescape entitas HTML (ganti karakter seperti <,>, &, " dan \' dengan versi HTML-nya)
+  json-prettify:
+    title: JSON mempercantik dan memformat
+    description: Percantik string JSON Anda ke dalam format yang mudah dibaca manusia.
+  docker-run-to-docker-compose-converter:
+    title: Docker dijalankan ke konverter penulisan Docker
+    description: Mengubah perintah "buruh pelabuhan" menjadi file pembuat buruh pelabuhan!
+  mac-address-lookup:
+    title: Pencarian alamat MAC
+    description: Temukan vendor dan produsen perangkat berdasarkan alamat MAC-nya.
+  mime-types:
+    title: Jenis MIME
+    description: Konversikan tipe MIME ke ekstensi file dan sebaliknya.
+  toml-to-json:
+    title: TOML ke JSON
+    description: Parsing dan konversi TOML ke JSON.
+  lorem-ipsum-generator:
+    title: Generator lorem ipsum
+    description: Lorem ipsum adalah teks placeholder yang biasa digunakan untuk menunjukkan bentuk visual dokumen atau jenis huruf tanpa bergantung pada konten yang bermakna
+  qrcode-generator:
+    title: Pembuat Kode QR
+    description: Buat dan unduh kode QR untuk URL (atau sekadar teks biasa), dan sesuaikan warna latar belakang dan latar depan.
+  wifi-qrcode-generator:
+    title: Pembuat Kode QR WiFi
+    description: Hasilkan dan unduh kode QR untuk koneksi cepat ke jaringan WiFi.
+  xml-formatter:
+    title: Pemformat XML
+    description: Percantik string XML Anda ke dalam format yang mudah dibaca manusia.
+  temperature-converter:
+    title: Konverter suhu
+    description: Konversi suhu derajat untuk Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur, dan Rømer.
+  chmod-calculator:
+    title: Kalkulator Chmod
+    description: Hitung izin dan perintah chmod Anda dengan kalkulator chmod online ini.
+  rsa-key-pair-generator:
+    title: Generator pasangan kunci RSA
+    description: Hasilkan pasangan kunci sertifikat pem pribadi dan publik RSA acak baru.
+  html-wysiwyg-editor:
+    title: Editor HTML WYSIWYG
+    description: Editor HTML WYSIWYG online kaya fitur yang menghasilkan kode sumber konten dengan segera.
+  yaml-to-toml:
+    title: YAML ke TOML
+    description: Parsing dan konversi YAML ke TOML.
+  mac-address-generator:
+    title: Pembuat alamat MAC
+    description: Masukkan jumlah dan awalan.Alamat MAC akan dibuat dalam huruf pilihan Anda (huruf besar atau kecil)
+  json-diff:
+    title: perbedaan JSON
+    description: Bandingkan dua objek JSON dan dapatkan perbedaan di antara keduanya.
+  jwt-parser:
+    title: pengurai JWT
+    description: Parsing dan dekode JSON Web Token (jwt) Anda dan tampilkan kontennya.
+  date-converter:
+    title: Konverter tanggal-waktu
+    description: Ubah tanggal dan waktu ke dalam berbagai format berbeda
+  phone-parser-and-formatter:
+    title: Pengurai dan pemformat telepon
+    description: Parsing, validasi, dan format nomor telepon.Dapatkan informasi tentang nomor telepon, seperti kode negara, jenis, dll.
+  ipv4-subnet-calculator:
+    title: Kalkulator subnet IPv4
+    description: Parsing blok CIDR IPv4 Anda dan dapatkan semua informasi yang Anda perlukan tentang subnet Anda.
+  og-meta-generator:
+    title: Buka generator meta grafik
+    description: Hasilkan tag meta HTML grafik terbuka dan sosial untuk situs web Anda.
+  ipv6-ula-generator:
+    title: pembangkit ULA IPv6
+    description: Hasilkan alamat IP lokal Anda sendiri yang tidak dapat dirutekan untuk jaringan Anda sesuai dengan RFC4193.
+  hash-text:
+    title: Teks hash
+    description: 'Hash string teks menggunakan fungsi yang Anda butuhkan: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 atau RIPEMD160'
+  json-to-toml:
+    title: JSON ke TOML
+    description: Parsing dan konversi JSON ke TOML.
+  device-information:
+    title: Informasi perangkat
+    description: Dapatkan informasi tentang perangkat Anda saat ini (ukuran layar, rasio piksel, agen pengguna, ...)
+  pdf-signature-checker:
+    title: Pemeriksa tanda tangan PDF
+    description: Verifikasi tanda tangan file PDF.File PDF yang ditandatangani berisi satu atau lebih tanda tangan yang dapat digunakan untuk menentukan apakah konten file telah diubah sejak file ditandatangani.
+  json-minify:
+    title: perkecil JSON
+    description: Perkecil dan kompres JSON Anda dengan menghapus spasi yang tidak diperlukan.
+  ulid-generator:
+    title: pembangkit ULID
+    description: Hasilkan Pengidentifikasi yang Dapat Diurutkan Secara Leksikografis Unik Universal (ULID) secara acak.
+  string-obfuscator:
+    title: Obfuscator string
+    description: Mengaburkan string (seperti rahasia, IBAN, atau token) agar dapat dibagikan dan diidentifikasi tanpa mengungkapkan kontennya.
+  base-converter:
+    title: Konverter basis bilangan bulat
+    description: Konversikan bilangan antara basis yang berbeda (desimal, heksadesimal, biner, oktal, basis64, ...)
+  yaml-to-json-converter:
+    title: Konverter YAML ke JSON
+    description: Cukup konversikan YAML ke JSON dengan konverter langsung online ini.
+  uuid-generator:
+    title: generator UUID
+    description: Pengidentifikasi Unik Universal (UUID) adalah nomor 128-bit yang digunakan untuk mengidentifikasi informasi dalam sistem komputer.Jumlah UUID yang mungkin adalah 16^32, yaitu 2^128 atau sekitar 3,4x10^38 (banyak sekali!).
+  ipv4-address-converter:
+    title: Konverter alamat IPv4
+    description: Ubah alamat IP menjadi representasi desimal, biner, heksadesimal, atau bahkan IPv6.
+  text-statistics:
+    title: Statistik teks
+    description: Dapatkan informasi tentang teks, jumlah karakter, jumlah kata, ukurannya dalam byte, ...
+  text-to-nato-alphabet:
+    title: Teks ke alfabet NATO
+    description: Ubah teks menjadi alfabet fonetik NATO untuk transmisi lisan.
+  basic-auth-generator:
+    title: Generator autentikasi dasar
+    description: Hasilkan header autentikasi dasar base64 dari nama pengguna dan kata sandi.
+  text-to-unicode:
+    title: Teks ke Unicode
+    description: Parsing dan ubah teks menjadi unicode dan sebaliknya
+  ipv4-range-expander:
+    title: Perluasan jangkauan IPv4
+    description: Dengan adanya alamat IPv4 awal dan akhir, alat ini menghitung subnet IPv4 yang valid beserta notasi CIDR-nya.
+  text-diff:
+    title: Perbedaan teks
+    description: Bandingkan dua teks dan lihat perbedaan di antara keduanya.
+  otp-generator:
+    title: Pembuat kode OTP
+    description: Hasilkan dan validasi OTP berbasis waktu (kata sandi satu kali) untuk otentikasi multi-faktor.
+  url-encoder:
+    title: Menyandikan/mendekode string berformat URL
+    description: Enkode teks ke format yang dikodekan URL (juga dikenal sebagai "dikodekan persen"), atau dekode dari format tersebut.
+  text-to-binary:
+    title: Teks ke biner ASCII
+    description: Ubah teks menjadi representasi biner ASCII dan sebaliknya.

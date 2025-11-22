@@ -1,0 +1,323 @@
+home:
+  categories:
+    newestTools: Nejnovější nástroje
+    favoriteTools: Vaše oblíbené nástroje
+    allTools: Všechny nástroje
+    favoritesDndToolTip: Přetažením změníte pořadí oblíbených
+  subtitle: Praktické nástroje pro vývojáře
+  toggleMenu: Přepnout nabídku
+  home: Domov
+  uiLib: UI Lib
+  support: Podpora vývoje IT nástrojů
+  buyMeACoffee: Kup mi kávu
+  follow:
+    title: Líbí se vám to-nástroje?
+    p1: Dejte nám hvězdu
+    githubRepository: IT-Tools úložiště GitHub
+    p2: nebo nás sledujte
+    twitterXAccount: Účet IT-Tools X
+    thankYou: Děkuju!
+  nav:
+    github: úložiště GitHub
+    githubRepository: IT-Tools úložiště GitHub
+    twitterX: X účet
+    twitterXAccount: Účet IT Tools X
+    about: O IT nástrojích
+    aboutLabel: O
+    darkMode: Tmavý režim
+    lightMode: Světelný režim
+    mode: Přepnout tmavý/světlý režim
+popup:
+  support: Podpora
+  donateTitle: Podpora přes Binance
+  donateId: Zkopírujte ID Binance
+  copied: Zkopírováno!
+  thankYou: Děkujeme za vaši podporu ❤️
+about:
+  content: '# O IT nástrojích
+
+    Tento úžasný web vytvořený pomocí ❤ od [Corentina Thomasseta](https://corentin.tech?utm_source=it-tools&utm_medium=about) shromažďuje užitečné nástroje pro vývojáře a lidi pracující v IT.Pokud to považujete za užitečné, neváhejte to sdílet s lidmi, o kterých si myslíte, že by to také mohlo být užitečné, a nezapomeňte si to uložit do záložek na liště zástupců!
+
+    IT Tools jsou open-source (pod licencí GPL-3.0) a jsou zdarma a vždy budou, ale hostování a obnovení názvu domény mě stojí peníze.Pokud chcete podpořit moji práci a povzbudit mě, abych přidal další nástroje, zvažte podporu tím, že mě [sponzorujete](https://www.buymeacoffee.com/cthmsst).
+
+    ## Technologie
+
+    IT Tools jsou vytvořeny ve Vue.js (Vue 3) s knihovnou komponent Naive UI a jsou hostovány a průběžně nasazovány společností Vercel.V některých nástrojích se používají open-source knihovny třetích stran, úplný seznam můžete najít v souboru [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json) v úložišti.
+
+    ## Našli jste chybu?Chybí nástroj?
+
+    Pokud potřebujete nástroj, který zde momentálně není, a myslíte si, že by mohl být užitečný, můžete odeslat žádost o funkci v [sekci problémů](https://github.com/CorentinTh/it-tools/issues/new/choose) v úložišti GitHub.
+
+    A pokud jste našli chybu nebo něco nefunguje podle očekávání, odešlete hlášení o chybě v [sekci problémů](https://github.com/CorentinTh/it-tools/issues/new/choose) v úložišti GitHub.'
+404:
+  notFound: 404 Nenalezeno
+  sorry: Omlouváme se, tato stránka zřejmě neexistuje
+  maybe: Možná mezipaměť dělá složité věci, zkuste vynutit obnovení?
+  backHome: Zpátky domů
+favoriteButton:
+  remove: Odebrat z oblíbených
+  add: Přidat k oblíbeným
+toolCard:
+  new: Nový
+search:
+  label: Vyhledávání
+tools:
+  categories:
+    favorite-tools: Vaše oblíbené nástroje
+    crypto: Krypto
+    converter: Konvertor
+    web: Web
+    images and videos: Obrázky a videa
+    development: Rozvoj
+    network: Síť
+    math: Matematika
+    measurement: Měření
+    text: Text
+    data: Data
+  password-strength-analyser:
+    title: Analyzátor síly hesla
+    description: Objevte sílu svého hesla pomocí tohoto analyzátoru síly hesla na straně klienta a nástroje pro odhad doby prolomení.
+  chronometer:
+    title: Chronometr
+    description: Sledujte dobu trvání věci.V podstatě chronometr s jednoduchými funkcemi chronometru.
+  token-generator:
+    title: Generátor tokenů
+    description: Vygenerujte náhodný řetězec s požadovanými znaky, velkými nebo malými písmeny, čísly a/nebo symboly.
+    uppercase: Velká písmena (ABC...)
+    lowercase: Malá písmena (abc...)
+    numbers: Čísla (123...)
+    symbols: Symboly (!-;...)
+    length: Délka
+    tokenPlaceholder: Token...
+    copied: Token zkopírován do schránky
+    button:
+      copy: Kopie
+      refresh: Obnovit
+  percentage-calculator:
+    title: Procentní kalkulačka
+    description: Snadno počítejte procenta z hodnoty na jinou hodnotu nebo z procent na hodnotu.
+  svg-placeholder-generator:
+    title: Generátor zástupných symbolů SVG
+    description: Vytvářejte obrázky svg pro použití jako zástupný symbol ve vašich aplikacích.
+  json-to-csv:
+    title: JSON do CSV
+    description: Převeďte JSON na CSV s automatickou detekcí záhlaví.
+  camera-recorder:
+    title: Kamerový záznamník
+    description: Pořiďte snímek nebo nahrajte video z webové kamery nebo fotoaparátu.
+  keycode-info:
+    title: Informace o kódu klíče
+    description: Najděte kód javascriptového klíče, kód, umístění a modifikátory jakékoli stisknuté klávesy.
+  emoji-picker:
+    title: Výběr emodži
+    description: Snadno zkopírujte a vložte emotikony a získejte hodnotu unicode a kódových bodů každého emotikonu.
+  color-converter:
+    title: Převodník barev
+    description: Převod barev mezi různými formáty (název hex, rgb, hsl a css)
+  image-converter:
+    title: Převodník formátů obrázků
+    description: Převádějte obrázky mezi PNG, JPEG a WebP přímo ve vašem prohlížeči.
+  bcrypt:
+    title: Bcrypt
+    description: Hash a porovnej textový řetězec pomocí bcrypt.Bcrypt je funkce hašování hesel založená na šifře Blowfish.
+  crontab-generator:
+    title: Generátor Crontab
+    description: Ověřte a vygenerujte crontab a získejte pro člověka čitelný popis plánu cron.
+  http-status-codes:
+    title: Stavové kódy HTTP
+    description: Seznam všech stavových kódů HTTP, jejich název a význam.
+  sql-prettify:
+    title: SQL zkrášlení a formátování
+    description: Formátujte a upravujte své SQL dotazy online (podporuje různé dialekty SQL).
+  benchmark-builder:
+    title: Tvůrce benchmarků
+    description: Snadno porovnejte dobu provádění úkolů s tímto velmi jednoduchým online nástrojem pro tvorbu benchmarků.
+  git-memo:
+    title: Git cheatsheet
+    description: Git je decentralizovaný software pro správu verzí.S tímto cheatsheetem budete mít rychlý přístup k nejběžnějším příkazům git.
+  slugify-string:
+    title: Slugify řetězec
+    description: Zabezpečte řetězec URL, název souboru a ID.
+  encryption:
+    title: Šifrovat / dešifrovat text
+    description: Šifrujte čistý text a dešifrujte šifrovaný text pomocí kryptografických algoritmů jako AES, TripleDES, Rabbit nebo RC4.
+  random-port-generator:
+    title: Generátor náhodných portů
+    description: Generujte náhodná čísla portů mimo rozsah "známých" portů (0-1023).
+  yaml-prettify:
+    title: Zkrášlení a formátování YAML
+    description: Upravte svůj řetězec YAML do přátelského, člověku čitelného formátu.
+  eta-calculator:
+    title: Kalkulačka ETA
+    description: Kalkulačka ETA (Estimated Time of Arrival) pro určení přibližného času ukončení úkolu, například času ukončení a trvání stahování souboru.
+  roman-numeral-converter:
+    title: Převodník římských čísel
+    description: Převeďte římská čísla na čísla a převeďte čísla na římská čísla.
+  hmac-generator:
+    title: Generátor Hmac
+    description: Vypočítá ověřovací kód zprávy na bázi hash (HMAC) pomocí tajného klíče a vaší oblíbené hašovací funkce.
+  bip39-generator:
+    title: Generátor přístupových frází BIP39
+    description: Vygenerujte přístupovou frázi BIP39 z existující nebo náhodné mnemotechnické pomůcky nebo získejte mnemotechnickou pomůcku z přístupové fráze.
+  base64-file-converter:
+    title: Převaděč souborů base64
+    description: Převeďte řetězec, soubor nebo obrázek do reprezentace base64.
+  list-converter:
+    title: Převaděč seznamu
+    description: Tento nástroj dokáže zpracovat data na základě sloupců a aplikovat různé změny (transponovat, přidat předponu a příponu, zpětný seznam, seznam řazení, hodnoty malými písmeny, hodnoty zkrátit) na každý řádek.
+  base64-string-converter:
+    title: Base64 řetězcový kodér/dekodér
+    description: Jednoduše zakódujte a dekódujte řetězce do jejich reprezentace base64.
+  toml-to-yaml:
+    title: TOML na YAML
+    description: Analyzujte a převeďte TOML na YAML.
+  math-evaluator:
+    title: Matematický hodnotitel
+    description: Kalkulačka pro vyhodnocování matematických výrazů.Můžete použít funkce jako sqrt, cos, sin, abs atd.
+  json-to-yaml-converter:
+    title: Převaděč JSON na YAML
+    description: Jednoduše převeďte JSON na YAML pomocí tohoto online živého převodníku.
+  url-parser:
+    title: analyzátor adres URL
+    description: Analyzujte adresu URL na jednotlivé části (protokol, původ, parametry, port, uživatelské jméno-heslo, ...)
+  iban-validator-and-parser:
+    title: IBAN validátor a parser
+    description: Ověřte a analyzujte čísla IBAN.Zkontrolujte, zda je IBAN platný, a získejte zemi BBAN, pokud se jedná o QR-IBAN a formát vhodný pro IBAN.
+  user-agent-parser:
+    title: Analyzátor uživatelských agentů
+    description: Zjistit a analyzovat prohlížeč, engine, OS, CPU a typ/model zařízení z řetězce user-agent.
+  numeronym-generator:
+    title: Generátor čísel
+    description: Numeronymum je slovo, kde se číslo používá k vytvoření zkratky.Například „i18n“ je numeronymem „internacionalizace“, kde 18 znamená počet písmen mezi prvním i a posledním n ve slově.
+  case-converter:
+    title: Pouzdro převodník
+    description: Transformujte velká a malá písmena řetězce a vyberte si mezi různými formáty
+  html-entities:
+    title: Escape HTML entity
+    description: Escape nebo zrušte kódování HTML entit (nahraďte znaky jako <,>, &, " a \" jejich HTML verzí)
+  json-prettify:
+    title: Zkrášlení a formátování JSON
+    description: Upravte svůj řetězec JSON do přátelského, člověku čitelného formátu.
+  docker-run-to-docker-compose-converter:
+    title: Docker run to Docker compose converter
+    description: Transformuje příkazy "docker run" na soubory docker-compose!
+  mac-address-lookup:
+    title: Vyhledání MAC adresy
+    description: Najděte dodavatele a výrobce zařízení podle jeho MAC adresy.
+  mime-types:
+    title: MIME typy
+    description: Převeďte typy MIME na přípony souborů a naopak.
+  toml-to-json:
+    title: TOML na JSON
+    description: Analyzujte a převeďte TOML na JSON.
+  lorem-ipsum-generator:
+    title: Generátor Lorem ipsum
+    description: Lorem ipsum je zástupný text běžně používaný k demonstraci vizuální formy dokumentu nebo typu písma, aniž by se spoléhal na smysluplný obsah.
+  qrcode-generator:
+    title: Generátor QR kódů
+    description: Vygenerujte a stáhněte si QR kód pro URL (nebo jen prostý text) a přizpůsobte si barvy pozadí a popředí.
+  wifi-qrcode-generator:
+    title: WiFi generátor QR kódů
+    description: Generujte a stahujte QR kódy pro rychlé připojení k WiFi sítím.
+  xml-formatter:
+    title: XML formátovač
+    description: Upravte svůj řetězec XML do přátelského, člověku čitelného formátu.
+  temperature-converter:
+    title: Převodník teploty
+    description: Převody teplot pro Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur a Rømer.
+  chmod-calculator:
+    title: Chmod kalkulačka
+    description: Spočítejte si svá chmod oprávnění a příkazy pomocí této online chmod kalkulačky.
+  rsa-key-pair-generator:
+    title: Generátor páru klíčů RSA
+    description: Vygenerujte nový náhodný pár klíčů soukromého a veřejného certifikátu Pem RSA.
+  html-wysiwyg-editor:
+    title: HTML WYSIWYG editor
+    description: Online WYSIWYG HTML editor s bohatými funkcemi, který okamžitě generuje zdrojový kód obsahu.
+  yaml-to-toml:
+    title: YAML do TOML
+    description: Analyzujte a převeďte YAML na TOML.
+  mac-address-generator:
+    title: Generátor MAC adres
+    description: Zadejte množství a předčíslí.MAC adresy budou generovány vámi zvolenými písmeny (velká nebo malá písmena)
+  json-diff:
+    title: Rozdíl JSON
+    description: Porovnejte dva objekty JSON a zjistěte rozdíly mezi nimi.
+  jwt-parser:
+    title: JWT analyzátor
+    description: Analyzujte a dekódujte svůj webový token JSON (jwt) a zobrazte jeho obsah.
+  date-converter:
+    title: Konvertor data a času
+    description: Převeďte datum a čas do různých různých formátů
+  phone-parser-and-formatter:
+    title: Telefonní analyzátor a formátovač
+    description: Analyzujte, ověřujte a formátujte telefonní čísla.Získejte informace o telefonním čísle, jako je kód země, typ atd.
+  ipv4-subnet-calculator:
+    title: Kalkulačka podsítě IPv4
+    description: Analyzujte své bloky IPv4 CIDR a získejte všechny potřebné informace o své podsíti.
+  og-meta-generator:
+    title: Otevřete metagenerátor grafů
+    description: Vygenerujte pro svůj web metaznačky open-graph a socials HTML.
+  ipv6-ula-generator:
+    title: Generátor IPv6 ULA
+    description: Vygenerujte si své vlastní lokální, nesměrovatelné IP adresy pro vaši síť podle RFC4193.
+  hash-text:
+    title: Hash text
+    description: 'Hashujte textový řetězec pomocí funkce, kterou potřebujete: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 nebo RIPEMD160'
+  json-to-toml:
+    title: JSON do TOML
+    description: Analyzujte a převeďte JSON do TOML.
+  device-information:
+    title: Informace o zařízení
+    description: Získejte informace o svém aktuálním zařízení (velikost obrazovky, poměr pixelů, uživatelský agent, ...)
+  pdf-signature-checker:
+    title: Kontrola podpisu PDF
+    description: Ověřte podpisy souboru PDF.Podepsaný soubor PDF obsahuje jeden nebo více podpisů, které lze použít k určení, zda byl obsah souboru od podepsání souboru změněn.
+  json-minify:
+    title: Minifikovat JSON
+    description: Minifikujte a komprimujte svůj JSON odstraněním zbytečných mezer.
+  ulid-generator:
+    title: Generátor ULID
+    description: Generujte náhodný univerzálně jedinečný lexikograficky tříditelný identifikátor (ULID).
+  string-obfuscator:
+    title: Obfuscator řetězců
+    description: Zaměňte řetězec (například tajemství, IBAN nebo token), aby jej bylo možné sdílet a identifikovat, aniž by byl odhalen jeho obsah.
+  base-converter:
+    title: Základní převodník celých čísel
+    description: Převeďte číslo mezi různými základy (desítkové, šestnáctkové, binární, osmičkové, základ 64, ...)
+  yaml-to-json-converter:
+    title: Převaděč YAML na JSON
+    description: Jednoduše převeďte YAML na JSON pomocí tohoto online živého převodníku.
+  uuid-generator:
+    title: Generátor UUID
+    description: Universally Unique Identifier (UUID) je 128bitové číslo používané k identifikaci informací v počítačových systémech.Počet možných UUID je 16^32, což je 2^128 nebo přibližně 3,4x10^38 (což je hodně!).
+  ipv4-address-converter:
+    title: Převaděč adres IPv4
+    description: Převeďte IP adresu na desítkovou, binární, hexadecimální nebo dokonce její reprezentaci IPv6.
+  text-statistics:
+    title: Textové statistiky
+    description: Získejte informace o textu, počtu znaků, počtu slov, jeho velikosti v bajtech, ...
+  text-to-nato-alphabet:
+    title: Text do abecedy NATO
+    description: Transformujte text do fonetické abecedy NATO pro ústní přenos.
+  basic-auth-generator:
+    title: Základní autorizační generátor
+    description: Vygenerujte základní autentizační hlavičku base64 z uživatelského jména a hesla.
+  text-to-unicode:
+    title: Text do Unicode
+    description: Analyzujte a převádějte text do unicode a naopak
+  ipv4-range-expander:
+    title: Rozšiřovač rozsahu IPv4
+    description: Vzhledem k počáteční a koncové adrese IPv4 tento nástroj vypočítá platnou podsíť IPv4 spolu s její notací CIDR.
+  text-diff:
+    title: Rozdíl textu
+    description: Porovnejte dva texty a uvidíte rozdíly mezi nimi.
+  otp-generator:
+    title: Generátor OTP kódu
+    description: Generujte a ověřujte časově založené OTP (jednorázové heslo) pro vícefaktorovou autentizaci.
+  url-encoder:
+    title: Kódovat/dekódovat řetězce ve formátu URL
+    description: Kódujte text do formátu zakódovaného pomocí adresy URL (také známého jako „kódování procent“) nebo z něj dekódujte.
+  text-to-binary:
+    title: Text do binárního kódu ASCII
+    description: Převeďte text na jeho binární reprezentaci ASCII a naopak.

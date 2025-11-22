@@ -1,0 +1,323 @@
+home:
+  categories:
+    newestTools: Legújabb eszközök
+    favoriteTools: Kedvenc eszközeid
+    allTools: Minden eszközt
+    favoritesDndToolTip: Húzza át a kedvencek átrendezéséhez
+  subtitle: Praktikus eszközök fejlesztőknek
+  toggleMenu: Váltó menü
+  home: Otthon
+  uiLib: UI Lib
+  support: Támogassa az IT-eszközök fejlesztését
+  buyMeACoffee: Vegyél nekem egy kávét
+  follow:
+    title: Szereted az eszközöket?
+    p1: Adj nekünk egy csillagot
+    githubRepository: IT-Tools GitHub adattár
+    p2: vagy kövessen minket
+    twitterXAccount: IT-Tools X fiók
+    thankYou: Köszönöm!
+  nav:
+    github: GitHub adattár
+    githubRepository: IT-Tools GitHub adattár
+    twitterX: X fiók
+    twitterXAccount: IT Tools X fiók
+    about: Az IT-eszközökről
+    aboutLabel: Körülbelül
+    darkMode: Sötét mód
+    lightMode: Fény mód
+    mode: Sötét/világos mód váltása
+popup:
+  support: Támogatás
+  donateTitle: Támogatás a Binance-en keresztül
+  donateId: Binance azonosító másolása
+  copied: Másolva!
+  thankYou: Köszönjük a támogatást❤️
+about:
+  content: '# Az IT-eszközökről
+
+    Ez a csodálatos webhely, amelyet a ❤-vel készített [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about), hasznos eszközöket gyűjt össze a fejlesztők és az informatikai területen dolgozók számára.Ha hasznosnak találja, kérjük, ossza meg másokkal is, akik szerinte hasznos lehet, és ne felejtse el könyvjelzővel ellátni a parancsikon sávjában!
+
+    Az IT Tools nyílt forráskódú (a GPL-3.0 licenc alatt) és ingyenes, és mindig is az lesz, de pénzembe kerül a domain név tárolása és megújítása.Ha támogatni szeretné munkámat, és további eszközök hozzáadására szeretne ösztönözni, kérjük, fontolja meg [szponzorálásom](https://www.buymeacoffee.com/cthmsst) támogatását.
+
+    ## Technológiák
+
+    Az IT Tools a Vue.js-ben (Vue 3) készült a Naive UI komponenskönyvtárral, és a Vercel üzemelteti és folyamatosan telepíti.Egyes eszközökben harmadik féltől származó nyílt forráskódú könyvtárakat használnak. A teljes listát a tárhely [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json) fájljában találhatja meg.
+
+    ## Hibát talált?Hiányzik egy eszköz?
+
+    Ha olyan eszközre van szüksége, amely jelenleg nem található itt, és úgy gondolja, hogy hasznos lehet, akkor küldjön be funkciókérést a GitHub-tárhely [problémák szakaszában](https://github.com/CorentinTh/it-tools/issues/new/choose).
+
+    Ha pedig hibát talál, vagy valami nem a várt módon működik, küldjön hibajelentést a GitHub-tárhely [problémák szakaszában](https://github.com/CorentinTh/it-tools/issues/new/choose).'
+404:
+  notFound: 404 Nem található
+  sorry: Úgy tűnik, ez az oldal nem létezik
+  maybe: Lehet, hogy a gyorsítótár trükkös dolgokat csinál, próbálja meg az erőltetett frissítést?
+  backHome: Vissza haza
+favoriteButton:
+  remove: Eltávolítás a kedvencek közül
+  add: Hozzáadás a kedvencekhez
+toolCard:
+  new: Új
+search:
+  label: Keresés
+tools:
+  categories:
+    favorite-tools: Kedvenc eszközeid
+    crypto: Crypto
+    converter: Átalakító
+    web: Web
+    images and videos: Képek és videók
+    development: Fejlesztés
+    network: Hálózat
+    math: Math
+    measurement: Mérés
+    text: Szöveg
+    data: Adat
+  password-strength-analyser:
+    title: Jelszóerősség-elemző
+    description: Fedezze fel jelszava erősségét ezzel a csak ügyféloldali jelszóerősség-elemzővel és feltörési idő becslő eszközzel.
+  chronometer:
+    title: Kronométer
+    description: Figyelje egy dolog időtartamát.Alapvetően egy kronométer egyszerű kronométer funkciókkal.
+  token-generator:
+    title: Token generátor
+    description: Véletlenszerű karakterlánc létrehozása a kívánt karakterekkel, kis- és nagybetűkkel, számokkal és/vagy szimbólumokkal.
+    uppercase: Nagybetűs (ABC...)
+    lowercase: Kisbetűs (abc...)
+    numbers: Számok (123...)
+    symbols: Szimbólumok (!-;...)
+    length: Hossz
+    tokenPlaceholder: A token...
+    copied: Token a vágólapra másolva
+    button:
+      copy: Másolat
+      refresh: Frissítés
+  percentage-calculator:
+    title: Százalékkalkulátor
+    description: Könnyen kiszámíthatja a százalékokat egy értékről egy másik értékre, vagy százalékról egy értékre.
+  svg-placeholder-generator:
+    title: SVG helyőrző generátor
+    description: Hozzon létre svg képeket, amelyeket helyőrzőként használhat az alkalmazásokban.
+  json-to-csv:
+    title: JSON-ból CSV-be
+    description: Konvertálja a JSON-t CSV-vé az automatikus fejlécészlelés segítségével.
+  camera-recorder:
+    title: Kamera felvevő
+    description: Készítsen képet vagy rögzítsen videót webkamerájáról vagy kamerájáról.
+  keycode-info:
+    title: Kulcskód információ
+    description: Keresse meg bármely lenyomott billentyű javascript kulcskódját, kódját, helyét és módosítóit.
+  emoji-picker:
+    title: Hangulatjelválasztó
+    description: Könnyedén másoljon és illesszen be hangulatjeleket, és kapja meg az egyes hangulatjelek unicode- és kódpontértékeit.
+  color-converter:
+    title: Színátalakító
+    description: Színek konvertálása a különböző formátumok között (hex, rgb, hsl és css név)
+  image-converter:
+    title: Képformátum-konverter
+    description: Képeket konvertálhatsz PNG, JPEG és WebP között közvetlenül a böngészőben.
+  bcrypt:
+    title: Bcrypt
+    description: Hash és hasonlítsa össze a szöveges karakterláncot a bcrypt használatával.A Bcrypt egy jelszó-kivonatoló funkció, amely a Blowfish titkosításon alapul.
+  crontab-generator:
+    title: Crontab generátor
+    description: Érvényesítse és generálja a crontab-ot, és megkapja a cron ütemezésének ember által olvasható leírását.
+  http-status-codes:
+    title: HTTP állapotkódok
+    description: Az összes HTTP állapotkód listája, neve és jelentése.
+  sql-prettify:
+    title: SQL szépítése és formázása
+    description: Formázza és szépítse SQL-lekérdezéseit online (különféle SQL dialektusokat támogat).
+  benchmark-builder:
+    title: Benchmark építő
+    description: Könnyen összehasonlíthatja a feladatok végrehajtási idejét ezzel a nagyon egyszerű online benchmark-készítővel.
+  git-memo:
+    title: Git cheatsheet
+    description: A Git egy decentralizált verziókezelő szoftver.Ezzel a csalólappal gyorsan hozzáférhet a leggyakoribb git parancsokhoz.
+  slugify-string:
+    title: Slugify string
+    description: Tegye biztonságossá a karakterlánc URL-címét, fájlnevét és azonosítóját.
+  encryption:
+    title: Szöveg titkosítása / visszafejtése
+    description: Titkosítson tiszta szöveget és fejtse ki a titkosított szöveget olyan titkosítási algoritmusok segítségével, mint az AES, a TripleDES, a Rabbit vagy az RC4.
+  random-port-generator:
+    title: Véletlenszerű port generátor
+    description: Véletlenszerű portszámokat generál az "ismert" portok tartományán kívül (0-1023).
+  yaml-prettify:
+    title: A YAML szépítése és formázása
+    description: Díszítse YAML-karakterláncát barátságos, ember által olvasható formátumba.
+  eta-calculator:
+    title: ETA kalkulátor
+    description: Egy ETA (Estimated Time of Arrival) számológép egy feladat hozzávetőleges befejezési idejének meghatározásához, például egy fájlletöltés befejezési idejét és időtartamát.
+  roman-numeral-converter:
+    title: Római szám átalakító
+    description: Alakítsa át a római számokat számokká és alakítsa át a számokat római számokká.
+  hmac-generator:
+    title: Hmac generátor
+    description: Kivonatalapú üzenet-hitelesítési kódot (HMAC) számít ki egy titkos kulcs és a kedvenc kivonatoló funkciója segítségével.
+  bip39-generator:
+    title: BIP39 jelmondat generátor
+    description: Hozzon létre egy BIP39 jelmondatot egy meglévő vagy véletlenszerű emlékeztetőből, vagy szerezze be a jelmondatot a jelmondatból.
+  base64-file-converter:
+    title: Base64 fájl konverter
+    description: Alakítson át egy karakterláncot, fájlt vagy képet base64-es reprezentációjává.
+  list-converter:
+    title: Lista konverter
+    description: Ez az eszköz képes feldolgozni az oszlop alapú adatokat, és különféle változtatásokat (transzponálás, elő- és utótag hozzáadása, lista megfordítása, rendezési lista, kisbetűs értékek, értékek csonkolása) alkalmazhat az egyes sorokon.
+  base64-string-converter:
+    title: Base64 karakterlánc kódoló/dekódoló
+    description: Egyszerűen kódolja és dekódolja a karakterláncokat a base64-es reprezentációjukba.
+  toml-to-yaml:
+    title: TOML-ből YAML-ba
+    description: Elemezze és konvertálja a TOML-t YAML-re.
+  math-evaluator:
+    title: Matematikai értékelő
+    description: Számológép matematikai kifejezések kiértékeléséhez.Olyan funkciókat használhat, mint az sqrt, cos, sin, abs stb.
+  json-to-yaml-converter:
+    title: JSON-YAML konverter
+    description: Egyszerűen konvertálja a JSON-t YAML-re ezzel az online élő konverterrel.
+  url-parser:
+    title: URL-elemző
+    description: Elemezze az URL-t a különálló részekre (protokoll, eredet, paraméterek, port, felhasználónév-jelszó stb.)
+  iban-validator-and-parser:
+    title: IBAN érvényesítő és elemző
+    description: Érvényesítse és elemezze az IBAN-számokat.Ellenőrizze, hogy az IBAN érvényes-e, és szerezze be az országot, a BBAN-t, hogy QR-IBAN-e és IBAN-barát formátum-e.
+  user-agent-parser:
+    title: Felhasználói ügynök elemző
+    description: A böngésző, a motor, az operációs rendszer, a CPU és az eszköztípus/modell észlelése és elemzése felhasználói ügynök karakterláncból.
+  numeronym-generator:
+    title: Numeronym generátor
+    description: A numeronima olyan szó, amelyben egy szám rövidítést képez.Például az „i18n” a „nemzetközivé válás” számneve, ahol a 18 a szó első i és az utolsó n közötti betűk számát jelöli.
+  case-converter:
+    title: Tok átalakító
+    description: Alakítsa át a karakterlánc kis- és nagybetűjét, és válasszon a különböző formátumok közül
+  html-entities:
+    title: Escape HTML entitások
+    description: Escape vagy unescape HTML entitások (az olyan karaktereket, mint a <,>, &, " és \' cserélje ki a HTML-verziójukra)
+  json-prettify:
+    title: JSON szépítése és formázása
+    description: Szépítse JSON-karakterláncát barátságos, ember által olvasható formátummá.
+  docker-run-to-docker-compose-converter:
+    title: A Docker futtatása a Docker-kompozíciós konverterhez
+    description: A „docker run” parancsokat docker-compose fájlokká alakítja!
+  mac-address-lookup:
+    title: MAC-cím keresése
+    description: Keresse meg az eszköz szállítóját és gyártóját a MAC-címe alapján.
+  mime-types:
+    title: MIME típusok
+    description: Konvertálja a MIME típusokat fájlkiterjesztésekké és fordítva.
+  toml-to-json:
+    title: TOML-ből JSON-ba
+    description: Elemezze és konvertálja a TOML-t JSON-ba.
+  lorem-ipsum-generator:
+    title: Lorem ipsum generátor
+    description: A Lorem ipsum egy helyőrző szöveg, amelyet általában egy dokumentum vagy betűtípus vizuális formájának bemutatására használnak anélkül, hogy értelmes tartalomra hagyatkozna.
+  qrcode-generator:
+    title: QR kód generátor
+    description: Generáljon és töltsön le QR-kódot egy URL-hez (vagy csak egyszerű szöveghez), és szabja testre a háttér és az előtér színét.
+  wifi-qrcode-generator:
+    title: WiFi QR kód generátor
+    description: Generáljon és töltsön le QR-kódokat a WiFi hálózatokhoz való gyors csatlakozáshoz.
+  xml-formatter:
+    title: XML formázó
+    description: Szépítse XML-karakterláncát egy barátságos, ember által olvasható formátumba.
+  temperature-converter:
+    title: Hőmérséklet átalakító
+    description: Hőmérséklet-konverziók foka Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur és Rømer esetén.
+  chmod-calculator:
+    title: Chmod számológép
+    description: Számítsa ki chmod engedélyeit és parancsait ezzel az online chmod számológéppel.
+  rsa-key-pair-generator:
+    title: RSA kulcspár generátor
+    description: Hozzon létre egy új véletlenszerű RSA privát és nyilvános PEM tanúsítvány kulcspárt.
+  html-wysiwyg-editor:
+    title: HTML WYSIWYG szerkesztő
+    description: Online, funkciókban gazdag WYSIWYG HTML szerkesztő, amely azonnal generálja a tartalom forráskódját.
+  yaml-to-toml:
+    title: YAML-tól TOML-ig
+    description: Elemezze és konvertálja a YAML-t TOML-re.
+  mac-address-generator:
+    title: MAC cím generátor
+    description: Adja meg a mennyiséget és az előtagot.A MAC-címek az Ön által választott kis- és nagybetűkkel (kis- vagy nagybetűkkel) generálódnak.
+  json-diff:
+    title: JSON diff
+    description: Hasonlítson össze két JSON-objektumot, és ismerje meg a köztük lévő különbségeket.
+  jwt-parser:
+    title: JWT elemző
+    description: Elemezze és dekódolja a JSON Web Token (jwt), és jelenítse meg a tartalmát.
+  date-converter:
+    title: Dátum-idő konverter
+    description: Konvertálja a dátumot és az időt különböző formátumokba
+  phone-parser-and-formatter:
+    title: Telefon elemző és formázó
+    description: Telefonszámok elemzése, érvényesítése és formázása.Információkat kaphat a telefonszámról, például országkódról, típusról stb.
+  ipv4-subnet-calculator:
+    title: IPv4 alhálózati számológép
+    description: Elemezze az IPv4 CIDR blokkjait, és szerezzen be minden szükséges információt az alhálózatról.
+  og-meta-generator:
+    title: Nyissa meg a graph meta generátort
+    description: Hozzon létre nyílt grafikonos és közösségi HTML-metacímkéket webhelyéhez.
+  ipv6-ula-generator:
+    title: IPv6 ULA generátor
+    description: Hozzon létre saját helyi, nem irányítható IP-címeket a hálózatához az RFC4193 szerint.
+  hash-text:
+    title: Hash szöveg
+    description: 'Hash egy szöveges karakterláncot a szükséges függvény használatával: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 vagy RIPEMD160'
+  json-to-toml:
+    title: JSON a TOML-hez
+    description: Elemezze és konvertálja a JSON-t TOML-re.
+  device-information:
+    title: Eszköz információ
+    description: Információkat kaphat aktuális eszközéről (képernyőméret, pixelarány, felhasználói ügynök stb.)
+  pdf-signature-checker:
+    title: PDF aláírás-ellenőrző
+    description: Ellenőrizze a PDF-fájl aláírásait.Az aláírt PDF-fájl egy vagy több aláírást tartalmaz, amelyek segítségével megállapítható, hogy a fájl tartalma megváltozott-e a fájl aláírása óta.
+  json-minify:
+    title: JSON kicsinyítés
+    description: Csökkentse és tömörítse a JSON-t a szükségtelen szóközök eltávolításával.
+  ulid-generator:
+    title: ULID generátor
+    description: Véletlenszerű, univerzálisan egyedi, lexikográfiailag rendezhető azonosító (ULID) létrehozása.
+  string-obfuscator:
+    title: Húros obfuszkátor
+    description: Homályosítson egy karakterláncot (például egy titkot, egy IBAN-t vagy egy tokent), hogy megoszthatóvá és azonosíthatóvá tegye a tartalmának felfedése nélkül.
+  base-converter:
+    title: Egész szám alap konverter
+    description: Szám konvertálása különböző bázisok között (tizedes, hexadecimális, bináris, oktális, base64, ...)
+  yaml-to-json-converter:
+    title: YAML-JSON konverter
+    description: Egyszerűen konvertálja a YAML-t JSON-ba ezzel az online élő konverterrel.
+  uuid-generator:
+    title: UUID generátor
+    description: Az univerzálisan egyedi azonosító (UUID) egy 128 bites szám, amelyet a számítógépes rendszerekben található információk azonosítására használnak.A lehetséges UUID-k száma 16^32, ami 2^128 vagy körülbelül 3,4x10^38 (ami sok!).
+  ipv4-address-converter:
+    title: IPv4 cím konverter
+    description: Konvertálja az IP-címet decimális, bináris, hexadecimális vagy akár IPv6-os reprezentációjává.
+  text-statistics:
+    title: Szöveges statisztikák
+    description: Információkat kaphat egy szövegről, a karakterek számáról, a szavak számáról, a méretéről bájtban, ...
+  text-to-nato-alphabet:
+    title: Szöveg NATO ábécé
+    description: A szöveg átalakítása a NATO fonetikus ábécéjére a szóbeli továbbításhoz.
+  basic-auth-generator:
+    title: Alapszintű hitelesítés-generátor
+    description: Hozzon létre egy base64 alapszintű hitelesítési fejlécet felhasználónévből és jelszóból.
+  text-to-unicode:
+    title: Szöveg Unicode-ba
+    description: Szöveg elemzése és konvertálása unicode-ba és fordítva
+  ipv4-range-expander:
+    title: IPv4 tartománybővítő
+    description: Adott egy kezdő és egy vég IPv4-címet, ez az eszköz kiszámítja az érvényes IPv4-alhálózatot a CIDR-jelöléssel együtt.
+  text-diff:
+    title: Szöveg különböz
+    description: Hasonlítson össze két szöveget, és nézze meg a köztük lévő különbségeket.
+  otp-generator:
+    title: OTP kód generátor
+    description: Időalapú OTP (egyszeri jelszó) létrehozása és érvényesítése a többtényezős hitelesítéshez.
+  url-encoder:
+    title: URL-formátumú karakterláncok kódolása/dekódolása
+    description: Kódolja a szöveget URL-kódolt formátumba (más néven "százalékos kódolású"), vagy dekódolja belőle.
+  text-to-binary:
+    title: Szöveg ASCII binárisba
+    description: Szöveg konvertálása ASCII bináris megjelenítésére és fordítva.

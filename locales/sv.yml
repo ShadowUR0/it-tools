@@ -1,0 +1,350 @@
+home:
+  categories:
+    newestTools: Nyaste verktygen
+    favoriteTools: 'Dina favoritverktyg'
+    allTools: 'Alla verktyg'
+    favoritesDndToolTip: 'Dra och släpp för att omordna favoriter'
+  subtitle: 'Praktiska verktyg för utvecklare'
+  toggleMenu: 'Växla meny'
+  home: Hem
+  uiLib: 'UI-bibliotek'
+  support: 'Stöd IT-Tools utveckling'
+  buyMeACoffee: 'Köp mig en kaffe'
+  follow:
+    title: 'Gillar du IT-Tools?'
+    p1: 'Ge oss ett stjärnkrav på'
+    githubRepository: 'IT-Tools GitHub-repository'
+    p2: 'eller följ oss på'
+    twitterXAccount: 'IT-Tools X konto'
+    thankYou: 'Tack!'
+  nav:
+    github: 'GitHub repository'
+    githubRepository: 'IT-Tools GitHub repository'
+    twitterX: 'X konto'
+    twitterXAccount: 'IT Tools X konto'
+    about: 'Om IT-Tools'
+    aboutLabel: 'Om'
+    darkMode: 'Mörkt läge'
+    lightMode: 'Ljust läge'
+    mode: 'Växla mellan mörkt/ljust läge'
+popup:
+  support: "Support"
+  donateTitle: "Stöd via Binance"
+  donateId: "Kopiera Binance ID"
+  copied: "Kopierad!"
+thankYou: "Tack för ditt stöd ❤️"
+
+about:
+  content: >
+    # Om IT-Tools
+
+    Denna fantastiska webbplats, skapad med ❤ av [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about), samlar användbara verktyg för utvecklare och personer som arbetar inom IT. Om du tycker att den är användbar, dela gärna med dig av den till personer som också kan finna den användbar och glöm inte att boka den i din genvägsfält!
+
+    IT Tools är open-source (under GPL-3.0-licensen) och gratis, och kommer alltid vara så, men det kostar mig pengar att vara värd för och förnya domännamnet. Om du vill stödja mitt arbete och uppmuntra mig att lägga till fler verktyg, vänligen överväg att stödja mig genom [sponsring](https://www.buymeacoffee.com/cthmsst).
+
+    ## Teknologier
+
+    IT Tools är byggt i Vue.js (Vue 3) med Naive UI-komponentbibliotek och är hostat och kontinuerligt distribuerat av Vercel. Tredjeparts open-source bibliotek används i vissa verktyg, och du kan hitta hela listan i [package.json](https://github.com/CorentinTh/it-tools/blob/main/package.json)-filen i repositoryt.
+
+    ## Hittade du en bugg? Saknas ett verktyg?
+
+    Om du behöver ett verktyg som inte finns här ännu, och tror att det kan vara användbart, är du välkommen att skicka en funktionförfrågan i [issues-sektionen](https://github.com/CorentinTh/it-tools/issues/new/choose) i GitHub-repositoryt.
+
+    Och om du hittade en bugg, eller om något inte fungerar som förväntat, vänligen lämna en buggrapport i [issues-sektionen](https://github.com/CorentinTh/it-tools/issues/new/choose) i GitHub-repositoryt.
+
+404:
+  notFound: '404 Inte funnen'
+  sorry: 'Förlåt, denna sida verkar inte existera'
+  maybe: 'Kanske gör cachen något konstigt, försök att tvinga uppdatering?'
+  backHome: 'Tillbaka hem'
+favoriteButton:
+  remove: 'Ta bort från favoriter'
+  add: 'Lägg till i favoriter'
+toolCard:
+  new: Ny
+search:
+  label: Sök
+tools:
+  categories:
+    favorite-tools: 'Dina favoritverktyg'
+    crypto: Krypto
+    converter: Konverterare
+    web: Web
+    images and videos: 'Bilder och videor'
+    development: Utveckling
+    network: Nätverk
+    math: Matematik
+    measurement: Mätning
+    text: Text
+    data: Data
+
+  password-strength-analyser:
+    title: Lösenordstyrkan analysator
+    description: Upptäck styrkan på ditt lösenord med denna klientbaserade lösenordstyrkeanalysator och tid att knäcka-verktyg.
+
+  chronometer:
+    title: Chronometer
+    description: Håll koll på längden på något. Grundläggande funktioner för en chronometer.
+
+  token-generator:
+    title: Token-generator
+    description: Generera en slumpmässig sträng med de tecken du vill ha, versaler eller gemener, siffror och/eller symboler.
+
+    uppercase: Versaler (ABC...)
+    lowercase: Gemener (abc...)
+    numbers: Siffror (123...)
+    symbols: Symboler (!-;...)
+    length: Längd
+    tokenPlaceholder: 'Token...'
+    copied: Token kopierad till urklipp
+    button:
+      copy: Kopiera
+      refresh: Uppdatera
+
+  percentage-calculator:
+    title: Procentkalkylator
+    description: Beräkna enkelt procent från ett värde till ett annat värde eller från procent till värde.
+
+  svg-placeholder-generator:
+    title: SVG-plats hållare generator
+    description: Generera SVG-bilder att använda som plats hållare i dina applikationer.
+
+  json-to-csv:
+    title: JSON till CSV
+    description: Konvertera JSON till CSV med automatisk headerdetektion.
+
+  camera-recorder:
+    title: Kameraspelare
+    description: Ta en bild eller spela in en video från din webbkamera eller kamera.
+
+  keycode-info:
+    title: Keycode-info
+    description: Hitta JavaScript keycode, kod, plats och modifierare för vilken som helst tryckt tangent.
+
+  emoji-picker:
+    title: Emoji-väljare
+    description: Kopiera och klistra enkelt in emojis och få unicode och kodpunktsvärdet för varje emoji.
+
+  color-converter:
+    title: Färgkonverterare
+    description: Konvertera färger mellan olika format (hex, rgb, hsl och css namn)
+
+  bcrypt:
+    title: Bcrypt
+    description: Hasha och jämför textsträngar med bcrypt. Bcrypt är en lösenordshashingfunktion baserat på Blowfish-cipher.
+
+  crontab-generator:
+    title: Crontab-generator
+    description: Validera och generera crontab och få en människoläsbar beskrivning av cron-schema.
+
+  http-status-codes:
+    title: HTTP-statuskoder
+    description: Listan på alla HTTP-statuskoder, deras namn och deras betydelse.
+
+  sql-prettify:
+    title: SQL-formattering och förbättring
+    description: Formatera och förbättra dina SQL-frågor online (stöder olika SQL-dialekter).
+
+  benchmark-builder:
+    title: Benchmark-builder
+    description: Jämför enkelt exekveringstid för uppgifter med denna mycket enkla online-benchmark-builder.
+
+  git-memo:
+    title: Git cheatsheet
+    description: Git är en decentraliserad versionhanteringsprogramvara. Med denna cheatsheet kommer du snabbt åt de vanligaste git-kommandona.
+
+  slugify-string:
+    title: Slugify sträng
+    description: Gör en sträng säker för URL, filnamn och id.
+
+  encryption:
+    title: Kryptera / dekryptera text
+    description: Kryptera klartext och dekryptera ciphertext med kryptografiska algoritmer som AES, TripleDES, Rabbit eller RC4.
+
+  random-port-generator:
+    title: Slumpmässig portgenerator
+    description: Generera slumpmässiga portnummer utanför intervallet av "kända" portar (0-1023).
+
+  yaml-prettify:
+    title: YAML-formattering och förbättring
+    description: Förbättra din YAML-sträng till ett vänligt och lättläst format.
+
+  eta-calculator:
+    title: ETA-kalkylator
+    description: En ETA (Estimated Time of Arrival) kalkylator för att bestämma den ungefärliga sluttiden för en uppgift, till exempel slut- och nedladdningstid för en fil.
+
+  roman-numeral-converter:
+    title: Romersk-siffra konverterare
+    description: Konvertera romerska siffror till siffror och konvertera siffror till romerska siffror.
+
+  hmac-generator:
+    title: Hmac-generator
+    description: Beräknar en hash-baserad meddelande autentisering kod (HMAC) med en hemlig nyckel och din favorit-hashfunktion.
+
+  bip39-generator:
+    title: BIP39 passphrase generator
+    description: Generera en BIP39 passphrase från en befintlig eller slumpmässig mnemonic, eller få mnemonic från passphrase.
+
+  base64-file-converter:
+    title: Base64 fil-konverterare
+    description: Konvertera en sträng, fil eller bild till dess base64-representation.
+
+  list-converter:
+    title: Lista konverterare
+    description: Detta verktyg kan bearbeta kolumnbaserade data och applicera olika förändringar (transponera, lägga till prefix och suffix, vända listor, sortera listor, konvertera till små bokstäver, trimma värden) på varje rad.
+
+  base64-string-converter:
+    title: Base64-sträng kodare/avkodare
+    description: Koda och avkoda strängar enkelt till och från deras base64-representation.
+
+  toml-to-yaml:
+    title: TOML till YAML
+    description: Bearbeta och konvertera TOML till YAML.
+
+  math-evaluator:
+    title: Matematik evaluator
+    description: En kalkylator för att utvärdera matematiska uttryck. Du kan använda funktioner som sqrt, cos, sin, abs, etc.
+
+  json-to-yaml-converter:
+    title: JSON till YAML-konverterare
+    description: Konvertera enkelt JSON till YAML med denna online-liv-konverterare.
+
+  url-parser:
+    title: URL-parser
+    description: Bearbeta en URL till sina separata beståndsdelar (protokoll, ursprung, parametrar, port, användarnamn-lösenord, ...).
+
+  iban-validator-and-parser:
+    title: IBAN-validator och parser
+    description: Validera och bearbeta IBAN-nummer. Kontrollera om ett IBAN är giltigt och få land, BBAN, om det är en QR-IBAN och IBAN-vänligt format.
+
+  user-agent-parser:
+    title: User-agent parser
+    description: Upptäck och bearbeta webbläsare, engine, OS, CPU och enhetstyp/-modell från en user-agent-sträng.
+
+  numeronym-generator:
+    title: Numeronim generator
+    description: En numeronim är ett ord där ett nummer används för att skapa en förkortning. Till exempel "i18n" är en numeronim av "internationalization" där 18 står för antalet bokstäver mellan första "i" och sista "n".
+
+  case-converter:
+    title: Stora/lilla bokstäver omvandlare
+    description: Omvandla ett textsträng till olika format.
+
+  html-entities:
+    title: Escape HTML-enheter
+    description: Escape eller unescape HTML-enheter (ersätt tecken som <,>, &, " och \' med deras HTML-version).
+
+  json-prettify:
+    title: JSON-formattering och förbättring
+    description: Förbättra din JSON-sträng till ett vänligt och lättläst format.
+
+  docker-run-to-docker-compose-converter:
+    title: Docker run till Docker compose konverterare
+    description: Omvandla "docker run"-kommandon till docker-compose-filer.
+
+  mac-address-lookup:
+    title: MAC-adress uppslag
+    description: Hitta tillverkare och leverantör för en enhet baserat på dess MAC-adress.
+
+  mime-types:
+    title: MIME-typer
+    description: Konvertera MIME-typer till filändelser och vice versa.
+
+  toml-to-json:
+    title: TOML till JSON
+    description: Bearbeta och konvertera TOML till JSON.
+
+  lorem-ipsum-generator:
+    title: Lorem Ipsum generator
+    description: Lorem ipsum är en platshållartext som används för att visa det visuella utseendet på ett dokument eller ett teckensnitt utan att förlita sig på meningsfullt innehåll.
+
+  qrcode-generator:
+    title: QR-kodgenerator
+    description: Generera och ladda ner en QR-kod för en URL (eller enkel text) och anpassa bakgrunds- och förgrundsfärgerna.
+
+  wifi-qrcode-generator:
+    title: WiFi QR-kodgenerator
+    description: Generera och ladda ner QR-koder för snabb anslutning till WiFi-nätverk.
+
+  xml-formatter:
+    title: XML-formattering
+    description: Förbättra din XML-sträng till ett vänligt och lättläst format.
+
+  temperature-converter:
+    title: Temperaturkonverterare
+    description: Omvandling av temperaturer för Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur och Rømer.
+
+  chmod-calculator:
+    title: Chmod kalkylator
+    description: Beräkna dina chmod-behörigheter och kommandon med denna online-chmod-kalkylator.
+
+  rsa-key-pair-generator:
+    title: RSA-nyckelpar generator
+    description: Generera ett nytt slumpmässigt RSA-privat och offentligt PEM-certifikatnyckelpar.
+
+  html-wysiwyg-editor:
+    title: HTML WYSIWYG-redigerare
+    description: Online, funktionsrik WYSIWYG HTML-redigerare som omedelbart genererar källkoden för innehållet.
+
+  yaml-to-toml:
+    title: YAML till TOML
+    description: Bearbeta och konvertera YAML till TOML.
+
+  mac-address-generator:
+    title: MAC-adressgenerator
+    description: Skriv in mängd och prefix. MAC-adresser kommer att genereras i den valda bokstavsstilen (versaler eller gemener).
+
+  json-diff:
+    title: JSON-diff
+    description: Jämför två JSON-objekt och få skillnaderna mellan dem.
+
+  jwt-parser:
+    title: JWT-parser
+    description: Bearbeta och dekoda din JSON Web Token (JWT) och visa dess innehåll.
+
+  date-converter:
+    title: Datum-tid konverterare
+    description: Omvandla datum och tid till olika format.
+
+  phone-parser-and-formatter:
+    title: Telefonparser och formaterare
+    description: Bearbeta, validera och formatera telefonnummer. Få information om telefonnumret, som landskod, typ osv.
+
+  ipv4-subnet-calculator:
+    title: IPv4 subnät kalkylator
+    description: Bearbeta dina IPv4 CIDR-block och få all information du behöver om ditt subnät.
+
+  og-meta-generator:
+    title: Open graph meta generator
+    description: Generera open-graph och sociala HTML-meta-taggar för din webbplats.
+
+  ipv6-ula-generator:
+    title: IPv6 ULA-generator
+    description: Generera egna lokala, icke-routbara IP-adresser för ditt nätverk enligt RFC4193.
+
+  hash-text:
+    title: Hasha text
+    description: 'Hasha en textsträng med den funktion du behöver: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 eller RIPEMD160.'
+
+  json-to-toml:
+    title: JSON till TOML
+    description: Bearbeta och konvertera JSON till TOML.
+
+  device-information:
+    title: Enhetsinformation
+    description: Få information om din nuvarande enhet (skärmstorlek, pixeltäthet, användaragent, ...).
+
+  pdf-signature-checker:
+    title: PDF signatur checker
+    description: Verifiera signaturerna på en PDF-fil. En signerad PDF-fil innehåller en eller flera signaturer som kan användas för att avgöra om innehållet har ändrats sedan filen signerades.
+
+  json-minify:
+    title: JSON-minifiering
+    description: Minifiera och komprimera din JSON genom att ta bort onödigt vitt utrymme.
+
+  ulid-generator:
+    title: ULID-generator
+    description: Generera slumpmässig Universellt Unik Lexikografiskt Sorterbar Identifierare (ULID).
+
+  string-obfuscator:
+    title: Strängobfuskator
+    description: Obfuskera en sträng (som ett hemligt ord, ett IBAN eller en token) för att göra den delbar och identifierbar utan att avslöja innehållet.
